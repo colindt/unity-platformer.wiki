@@ -1,1 +1,1 @@
-Welcome to the unity-platformer wiki!
+[Proposal](../Proposal)
