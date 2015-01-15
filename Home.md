@@ -1,1 +1,1 @@
-[Proposal](../Proposal)
+[Proposal](//github.com/colindt/unity-platformer/wiki/Proposal)
