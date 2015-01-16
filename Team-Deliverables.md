@@ -1,6 +1,6 @@
 Date | Deliverable
 ----:|:-----------
-17 Jan | [Publically Accessible Project Wiki](//github.com/colindt/unity-platformer/wiki)
+17 Jan | [Publically Accessible Project Wiki](https://github.com/colindt/unity-platformer/wiki)
 24 Jan | Organization Chart
 31 Jan | Requirements Document
 7 Feb | Pert & Gantt Charts
