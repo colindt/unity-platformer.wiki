@@ -1,3 +1,3 @@
-* [Proposal](//github.com/colindt/unity-platformer/wiki/Proposal)
-* [Team Members](//github.com/colindt/unity-platformer/wiki/Team-Members)
-* [Team Deliverables](//github.com/colindt/unity-platformer/wiki/Team-Deliverables)
+* [Proposal](https://github.com/colindt/unity-platformer/wiki/Proposal)
+* [Team Members](https://github.com/colindt/unity-platformer/wiki/Team-Members)
+* [Team Deliverables](https://github.com/colindt/unity-platformer/wiki/Team-Deliverables)
