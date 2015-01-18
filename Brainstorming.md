@@ -12,3 +12,4 @@
 * Continuous gravity field (vectors! Better explanation coming soon)
 * Achievements
 * Weapon/Suit/Equipment upgrades (a la Metroid)
+  * Revisiting old levels for unlockables and easter eggs
