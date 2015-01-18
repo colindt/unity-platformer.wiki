@@ -10,3 +10,5 @@
 * Level editor
   * Level pack marketplace
 * Continuous gravity field (vectors! Better explanation coming soon)
+* Achievements
+* Weapon/Suit/Equipment upgrades (a la Metroid)
