@@ -13,3 +13,4 @@
 * Achievements
 * Weapon/Suit/Equipment upgrades (a la Metroid)
   * Revisiting old levels for unlockables and easter eggs
+* Storyline
