@@ -9,7 +9,12 @@
   * Co-op
 * Level editor
   * Level pack marketplace
-* Continuous gravity field (vectors! Better explanation coming soon)
+* Continuous gravity field
+  * Instead of having the same gravity on the whole level, each "cell" has its own gravity. Items rotate all cells' gravity.
+  * Cell gravity indicated by background, something like this:  
+![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/vector45-1.gif)![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/vector2.gif)![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/vector45-2.gif)  
+![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/vector1.gif)![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/vector1.gif)![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/vector3.gif)  
+![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/vector45-4.gif)![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/vector4.gif)![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/vector45-3.gif)
 * Achievements
 * Weapon/Suit/Equipment upgrades (a la Metroid)
   * Revisiting old levels for unlockables and easter eggs
