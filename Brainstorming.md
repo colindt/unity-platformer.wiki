@@ -25,3 +25,4 @@
   * Revisiting old levels for unlockables and easter eggs
   * Upgrades specific to the environment
 * Storyline
+* Enemies
