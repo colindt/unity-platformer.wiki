@@ -26,3 +26,4 @@
   * Upgrades specific to the environment
 * Storyline
 * Enemies
+* Moving platforms
