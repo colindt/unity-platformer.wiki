@@ -27,3 +27,4 @@
 * Storyline
 * Enemies
 * Moving platforms
+* Sound & Music
