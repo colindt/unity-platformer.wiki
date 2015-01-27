@@ -2,4 +2,4 @@
 * [Team Members](https://github.com/colindt/unity-platformer/wiki/Team-Members)
 * [Team Deliverables](https://github.com/colindt/unity-platformer/wiki/Team-Deliverables)
 * [Brainstorming](https://github.com/colindt/unity-platformer/wiki/Brainstorming)
-* [Meeting Notes](../meeting-notes)
+* [Meeting Notes](meeting-notes)
