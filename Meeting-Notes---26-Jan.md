@@ -1,5 +1,3 @@
-[Reference photo](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/meetings/26jan.jpg)
-
 * Proof of Concept (one milestone)
   * Unity (Ben)
     * Left / right movement
@@ -28,3 +26,6 @@
     * Regions
   * Unity
     * Use new art
+
+Reference Photo:  
+![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/meetings/26jan.jpg)
