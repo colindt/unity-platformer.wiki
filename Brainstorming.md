@@ -28,3 +28,4 @@
 * Enemies
 * Moving platforms
 * Sound & Music
+* Incorporate more optical illusions into the art.
