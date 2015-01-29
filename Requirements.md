@@ -1,3 +1,8 @@
+Goal:
+* Create platformer game
+* Initially available on Android
+* Put onto market
+
 Gameplay:
 * User controlled player w/ gun
 * Player can move left/right and jump
