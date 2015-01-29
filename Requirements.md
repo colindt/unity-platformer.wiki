@@ -12,7 +12,6 @@ Level Design:
 Storyline:
 * Captivating
 * Intriguing
-* Plot twist?
 
 Environment:
 * Initial 10 levels from old version
