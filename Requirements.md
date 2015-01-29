@@ -6,16 +6,13 @@ Gameplay:
 * Obtainable keys that unlock specific blocks
 * Spikes that hurt/kill player
 
-
 Level Design:
 * Dynamic and challenging
-
 
 Storyline:
 * Captivating
 * Intriguing
 * Plot twist?
-
 
 Environment:
 * Initial 10 levels from old version
