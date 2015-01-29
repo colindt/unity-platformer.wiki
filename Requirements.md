@@ -15,8 +15,7 @@ Level Design:
 * Dynamic and challenging
 
 Storyline:
-* Captivating
-* Intriguing
+* Captivating and Intriguing
 
 Environment:
 * Initial 10 levels from old version
