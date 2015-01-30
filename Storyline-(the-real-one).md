@@ -1,4 +1,5 @@
-* Overmind AI, Mother
+* Overmind AI, Mother takes over human city
+* Humans debate whether to destroy or communicate with Mother
 * Mother wants to leave earth and terraform a new planet to get away from humans
 * Mother trains children AI robots to gather samples from various regions around the world
 * You are one of these robots
