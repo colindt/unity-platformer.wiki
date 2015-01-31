@@ -1,8 +1,8 @@
-Level Layout:
+[Level Layout](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/plain.png):
 ![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/plain.png)
 
-Scrolling Views:
+[Scrolling Views](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/views.png):
 ![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/views.png)
 
-Path Through Level:
+[Path Through Level](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/path.png):
 ![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/path.png)
