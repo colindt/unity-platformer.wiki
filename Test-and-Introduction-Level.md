@@ -18,28 +18,22 @@ This level is designed to introduce the player to the game, as well as test all 
 * unlocking doors
 * finishing a level
 
-##Level Layout
-[Direct link for easier viewing.](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/plain.png)
+(Click on the images below for a full-size view.)
 
-![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/plain.png)
+##Level Layout
+[![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/plain.png)](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/plain.png)
 
 ##Scrolling Views
-[Direct link for easier viewing.](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/views.png)
-
 View items are colored to correspond with the view outlines. Green is the initial view, and uses horizontal scrolling.
 
-![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/views.png)
+[![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/views.png)](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/views.png)
 
 ##Path Through Level
-[Direct link for easier viewing.](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/path.png)
-
 The path starts at the player marker and ends at the exclamation point. Wrapping is indicated by letter pairs, going from capital to lower case.
 
-![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/path.png)
+[![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/path.png)](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/path.png)
 
 ##Path with Views
-[Direct link for easier viewing.](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/both.png)
-
 Previous two images combined.
 
-![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/both.png)
+[![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/both.png)](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/levels/test/both.png)
