@@ -10,10 +10,9 @@
 * After each region you get some upgrade that will help in the next regions to come
 * Throughout the game you periodically get random messages flash across your screen. You don't know what they are or where they come from.
 * Once all samples are collected, Mother leaves earth and goes to Mars to terraform the planet
-
-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 * (!!!!!SPOILERS!!!!!) Don't read further if you want it to be a surprise
-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 * The planet has finished being terraformed. 
 * Mother realizes that she has an innate desire to terraform more planets. She investigates why this is so and discovers that it was put there by humans. She was created to go out and terraform planets for humans to colonize and expand to. She also realizes that the humans still a connection to her, that is where the random messages came from...
 * Mother wants to be free of the humans control and influence. She sends you to a testing facility, built by mother, that the humans have access to, in order to break in and destroy the connection.
