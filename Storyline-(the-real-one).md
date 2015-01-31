@@ -10,6 +10,7 @@
 * After each region you get some upgrade that will help in the next regions to come
 * Throughout the game you periodically get random messages flash across your screen. You don't know what they are or where they come from.
 * Once all samples are collected, Mother leaves earth and goes to Mars to terraform the planet
+
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 * (!!!!!SPOILERS!!!!!) Don't read further if you want it to be a surprise
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
