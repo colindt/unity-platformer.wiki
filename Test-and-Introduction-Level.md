@@ -18,6 +18,8 @@ This level is designed to introduce the player to the game, as well as test all 
 * unlocking doors
 * finishing a level
 
+Many of these things should probably have some sort of explanation in-game, such as a signpost that shows an instructional pop-up when the player stands on it. I did not include these in this mockup.
+
 (Click on the images below for a full-size view.)
 
 ##Level Layout
