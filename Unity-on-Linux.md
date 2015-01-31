@@ -1,4 +1,4 @@
-[This repo](https://github.com/colindt/Unity3D-on-Wine) has some stuff for getting Unity to work on Wine. (That's my fork of it with one minor fix and an updated version of Unity. [Original here](https://github.com/Unity3D-Wine-Support/Unity3D-on-Wine).)
+[This repo](https://github.com/colindt/Unity3D-on-Wine) has some stuff for getting the Unity editor to work on Wine. (That's my fork of it with one minor fix and an updated version of Unity. [Original here](https://github.com/Unity3D-Wine-Support/Unity3D-on-Wine).)
 
 Clone repo:
  
