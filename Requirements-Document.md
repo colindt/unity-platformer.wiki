@@ -24,4 +24,4 @@ Environment:
 * E1 - Initial 10 levels from old version
 * E2 - New "regions" with several levels in each
 * E3 - Upgrades that suit environment
-** Possible regions: tropical, jungle, ice, mountain, fire/volcano, desert, water, etc.
+- Possible regions: tropical, jungle, ice, mountain, fire/volcano, desert, water, etc.
