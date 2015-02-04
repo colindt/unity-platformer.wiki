@@ -1,23 +1,27 @@
 Goal:
-* Create platformer game
-* Initially available on Android
-* Put onto market
+* G1 - Create platformer game
+* G2 - Initially available on Android
+* G3 - Put onto market
 
 Gameplay:
-* User controlled player w/ gun
-* Player can move left/right and jump
-* Blocks that change gravity
-* Blocks that break when shot with gun
-* Obtainable keys that unlock specific blocks
-* Spikes that hurt/kill player
+* GP1 - User controlled player w/ gun
+* GP2 - Player can move left/right and jump
+* GP3 - Blocks that change gravity
+* GP4 - Blocks that break when shot with gun
+* GP5 - Obtainable keys that unlock specific blocks
+* GP6 - Spikes that hurt/kill player
 
 Level Design:
-* Dynamic and challenging
+* LD1 - Create instructions/test level
+* LD2 - Design puzzles using newly discussed possible mechanics
 
 Storyline:
-* Captivating and intriguing
+* S1 - Create a story line
+* S2 - Use of existing levels makes sense
+* S3 - Scaleable - Makes addition of new regions make sense
 
 Environment:
-* Initial 10 levels from old version
-* New "regions" with several levels in each
-* Possible regions: tropical, jungle, ice, mountain, fire/volcano, desert, water, etc.
+* E1 - Initial 10 levels from old version
+* E2 - New "regions" with several levels in each
+* E3 - Upgrades that suit environment
+** Possible regions: tropical, jungle, ice, mountain, fire/volcano, desert, water, etc.
