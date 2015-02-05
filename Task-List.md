@@ -1,34 +1,34 @@
-Goal:
-* 1 - Create platformer game
-* 2 - Adapt to android devices
-* 3 - Put onto market
+Tasks:
 
-Naming standard: Lx.y, where L is the category, x is milestone #, y is item in group
-
-Gameplay:
-* G1.1 - User controlled player
-* G1.2 - Player can move left/right and jump
-* G1.3 - Blocks that change gravity
-* G1.4 - Blocks that break when shot with gun
-* G1.5 - Obtainable keys that unlock specific blocks
-* G1.6 - Spikes that hurt/kill player
-* G1.7 - Blocks that lock screen
-* G1.8 - When screen is locked, player jumps from one side of lock to the other
-* G1.9 - When player dies, he starts at beginning of level
-* G1.10 - Player can finish level
-* G1.11 - Working gun
-* ----------
-* G2.1 - Player can manually control vertical gravity
-* G2.2 - Player can manually control horizontal gravity
-* G2.3 - Player can manually lock screen scroll
-* G2.4 - Mechanic for next region
-* G2.5 - Player can progress through levels
-
-Level Design:
-* L1.1 - Create instructions/test level
-* L1.2 - Design puzzles using newly discussed possible mechanics
-* ----------
-* L2.1 - Design for next region using new mechanics, plugging in puzzles previously designed
+* G1.1.1 - Make a player controllable
+* G1.2.1 - Control player with left/right and jump
+* G1.3.1 - Make blocks that when touched change gravity
+* G1.4.1 - Make blocks that break when shot
+* G1.5.1 - Make keys and unlockable doors
+* G1.6.1 - Make spikes that hurt player
+* G1.6.2 - Implement health system
+* G1.6.3 - Make player die after health is gone
+* G1.9.1 - When player dies, make him restart level
+* G1.7.1;G1.8.1 - Make horizontal lock screen work
+* G1.7.2;G1.8.2 - Make vertical lock screen work
+* G1.7.3 - Make blocks that lock the screen
+* G1.10.1 - Make finish level blocks
+* G1.10.2 - Make finish level blocks finish the level
+* G1.11.1 - Make button to fire gun
+* G1.11.2 - Make gun fire bullets
+* G1.11.3 - Make bullet interactions with blocks  
+** Most blocks don't break, but breakable blocks break
+* G2.0.1 - Make button layover to control gravity
+* G2.1.1 - Make vertical gravity control work
+* G2.2.1 - Make horizontal gravity control work
+* G2.3.1 - Make button layover to lock screen scroll
+* G2.4.1 - Make mechanic for next region work
+* G2.5.1 - Make finish level start player at next level
+* L1.1.1 - Design instructions/test level
+* L1.1.2 - Incorporate all mechanics into test level
+* L1.2.1 - Play with proposed mechanics
+* L1.2.2 - Design puzzles using proposed mechanics
+* L2.1.1 - Incorporate puzzles depending on new mechanics
 
 Storyline:
 * S1.1 - Create a story line
