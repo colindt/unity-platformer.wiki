@@ -35,10 +35,10 @@ Storyline:
 * S2.1 - Write script for next region
 
 Environment:
-* E1.1 - Initial 10 levels from old version
-* E1.2 - New "regions" with several levels in each
-* E1.3 - Upgrades that suit environment
-* E1.4 - Decide on mechanic for next region
+* E2.1 - Port initial 10 levels from old version
+* E2.2 - Decide on mechanic for next region
+* E2.3 - Design new "regions" with several levels in each
+* E2.4 - Design upgrades that suit environment
 - Possible regions: tropical, jungle, ice, mountain, fire/volcano, desert, water, etc.
 
 Art:
