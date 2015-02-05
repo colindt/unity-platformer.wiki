@@ -30,6 +30,8 @@ Tasks:
 * L1.2.2 - Design puzzles using proposed mechanics
 * L2.1.1 - Incorporate puzzles depending on new mechanics
 
+
+Not finished yet:
 Storyline:
 * S1.1 - Create a story line
 * S1.2 - Use of existing levels makes sense
