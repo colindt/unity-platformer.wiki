@@ -13,11 +13,11 @@ Gameplay:
 * 1.6 - Spikes that hurt/kill player
 * 1.7 - Blocks that lock screen
 * 1.8 - When screen is locked, player jumps from one side of lock to the other
-* 1.9 - Decide on mechanic for next region
 
 * 2.1 - Player can manually controls vertical gravity
 * 2.2 - Player can manually controls horizontal gravity
 * 2.3 - Player can manually locks screen scroll
+* 2.4 - Mechanic for next region
 
 Level Design:
 * 1.1 - Create instructions/test level
@@ -35,6 +35,7 @@ Environment:
 * 1.1 - Initial 10 levels from old version
 * 1.2 - New "regions" with several levels in each
 * 1.3 - Upgrades that suit environment
+* 1.4 - Decide on mechanic for next region
 - Possible regions: tropical, jungle, ice, mountain, fire/volcano, desert, water, etc.
 
 Art:
