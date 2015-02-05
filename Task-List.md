@@ -29,28 +29,23 @@ Tasks:
 * L1.2.1 - Play with proposed mechanics
 * L1.2.2 - Design puzzles using proposed mechanics
 * L2.1.1 - Incorporate puzzles depending on new mechanics
-
-
-Not finished yet:
-Storyline:
-* S1.1 - Create a story line
-* S1.2 - Use of existing levels makes sense
-* S1.3 - Scaleable - Makes addition of new regions make sense
-* S1.4 - Write script for intro and initial 10 levels
-* ----------
-* S2.1 - Write script for next region
-
-Environment:
-* E2.1 - Port initial 10 levels from old version
-* E2.2 - Decide on mechanic for next region
-* E2.3 - Design new "regions" with several levels in each
-* E2.4 - Design upgrades that suit environment
-- Possible regions: tropical, jungle, ice, mountain, fire/volcano, desert, water, etc.
-
-Art:
-* A1.1 - Art for intro screen
-* A1.2 - Changes to original sprites for initial 10 levels
-* A1.3 - Concept for each of the possible regions
-* A1.4 - New basic sprites for new regions
-* ----------
-* A2.1 - In-depth art for next region
+* S1.1.1 - Identify story line goals
+* S1.1.2 - Identify exposition and plot points
+* S1.2.1 - Incorporate existing levels into exposition/plot
+* S1.3.1 - Incorporate new regions into exposition/plot
+* S1.4.1 - Write script for intro and initial 10 levels
+* S2.1.1 - Write script for region 2
+* E2.1.1 - Remake initial 10 levels
+* E2.2.1 - Decide on mechanic for region 2
+* E2.3.1 - Design regions 3, 4
+* E2.4.1 - Design new mechanics for regions 3, 4
+* A1.1.1 - Initial idea for intro screen
+* A1.1.2 - Fully made intro screen
+* A1.2.1 - Review sprites for initial levels
+* A1.2.2 - Make any new required sprites
+* A1.3.1 - Make rough concept art for region 2
+* A1.3.2 - Make rough concept art for region 3
+* A1.4.1 - Concept for sprites for region 2
+* A2.1.1 - Actual sprites for region 2
+* A2.1.2 - Actual pixelated art for region 2
+* A2.2.1 - Make rough concept art for region 4
