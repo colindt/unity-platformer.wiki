@@ -1,6 +1,6 @@
 Goal:
 * 1 - Create platformer game
-* 2 - Initially available on Android
+* 2 - Adapt to android devices
 * 3 - Put onto market
 
 Naming standard: Lx.y, where L is the category, x is milestone #, y is item in group
@@ -45,5 +45,5 @@ Art:
 * A1.1 - Art for intro screen
 * A1.2 - Changes to original sprites for initial 10 levels
 * A1.3 - Concept for each of the possible regions
-* A1.4 - New sprites for new regions
+* A1.4 - New basic sprites for new regions
 * A2.1 - In-depth art for next region
