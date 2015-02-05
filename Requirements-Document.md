@@ -13,11 +13,14 @@ Gameplay:
 * 1.6 - Spikes that hurt/kill player
 * 1.7 - Blocks that lock screen
 * 1.8 - When screen is locked, player jumps from one side of lock to the other
+* 1.9 - When player dies, he starts at beginning of level
+* 1.10 - Player can finish level
 
 * 2.1 - Player can manually controls vertical gravity
 * 2.2 - Player can manually controls horizontal gravity
 * 2.3 - Player can manually locks screen scroll
 * 2.4 - Mechanic for next region
+* 2.5 - Player can progress through levels
 
 Level Design:
 * 1.1 - Create instructions/test level
