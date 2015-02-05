@@ -26,8 +26,8 @@ Gameplay:
 
 Level Design:
 * L1.1 - Create instructions/test level
-* ----------
 * L1.2 - Design puzzles using newly discussed possible mechanics
+* ----------
 * L2.1 - Design for next region using new mechanics, plugging in puzzles previously designed
 
 Storyline:
