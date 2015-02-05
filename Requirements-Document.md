@@ -1,11 +1,11 @@
-# Goal:
+# Goal
 * 1 - Create platformer game
 * 2 - Adapt to android devices
 * 3 - Put onto market
 
 Naming standard: Lx.y, where L is the category, x is milestone #, y is item in group
 
-# Gameplay:
+# Gameplay
 * G1.1 - User controlled player
 * G1.2 - Player can move left/right and jump
 * G1.3 - Blocks that change gravity
@@ -24,13 +24,13 @@ Naming standard: Lx.y, where L is the category, x is milestone #, y is item in g
 * G2.4 - Mechanic for next region
 * G2.5 - Player can progress through levels
 
-# Level Design:
+# Level Design
 * L1.1 - Create instructions/test level
 * L1.2 - Design puzzles using newly discussed possible mechanics
 * ----------
 * L2.1 - Design for next region using new mechanics, plugging in puzzles previously designed
 
-# Storyline:
+# Storyline
 * S1.1 - Create a story line
 * S1.2 - Use of existing levels makes sense
 * S1.3 - Scaleable - Makes addition of new regions make sense
@@ -38,14 +38,14 @@ Naming standard: Lx.y, where L is the category, x is milestone #, y is item in g
 * ----------
 * S2.1 - Write script for next region
 
-# Environment:
+# Environment
 * E2.1 - Port initial 10 levels from old version
 * E2.2 - Decide on mechanic for next region
 * E2.3 - Design new "regions" with several levels in each
 * E2.4 - Design upgrades that suit environment
 - Possible regions: tropical, jungle, ice, mountain, fire/volcano, desert, water, etc.
 
-# Art:
+# Art
 * A1.1 - Art for intro screen
 * A1.2 - Changes to original sprites for initial 10 levels
 * A1.3 - Concept for each of the possible regions
