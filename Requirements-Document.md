@@ -4,6 +4,7 @@ Goal:
 * 3 - Put onto market
 
 Naming standard: Lx.y, where L is the category, x is milestone #, y is item in group
+
 Gameplay:
 * G1.1 - User controlled player
 * G1.2 - Player can move left/right and jump
@@ -16,7 +17,7 @@ Gameplay:
 * G1.9 - When player dies, he starts at beginning of level
 * G1.10 - Player can finish level
 * G1.11 - Working gun
-
+* ----------
 * G2.1 - Player can manually control vertical gravity
 * G2.2 - Player can manually control horizontal gravity
 * G2.3 - Player can manually lock screen scroll
@@ -25,6 +26,7 @@ Gameplay:
 
 Level Design:
 * L1.1 - Create instructions/test level
+* ----------
 * L1.2 - Design puzzles using newly discussed possible mechanics
 * L2.1 - Design for next region using new mechanics, plugging in puzzles previously designed
 
@@ -33,6 +35,7 @@ Storyline:
 * S1.2 - Use of existing levels makes sense
 * S1.3 - Scaleable - Makes addition of new regions make sense
 * S1.4 - Write script for intro and initial 10 levels
+* ----------
 * S2.1 - Write script for next region
 
 Environment:
@@ -47,4 +50,5 @@ Art:
 * A1.2 - Changes to original sprites for initial 10 levels
 * A1.3 - Concept for each of the possible regions
 * A1.4 - New basic sprites for new regions
+* ----------
 * A2.1 - In-depth art for next region
