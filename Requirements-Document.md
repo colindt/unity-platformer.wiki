@@ -5,7 +5,7 @@ Goal:
 
 Naming standard: Lx.y, where L is the category, x is milestone #, y is item in group
 Gameplay:
-* G1.1 - User controlled player w/ gun
+* G1.1 - User controlled player
 * G1.2 - Player can move left/right and jump
 * G1.3 - Blocks that change gravity
 * G1.4 - Blocks that break when shot with gun
@@ -15,10 +15,11 @@ Gameplay:
 * G1.8 - When screen is locked, player jumps from one side of lock to the other
 * G1.9 - When player dies, he starts at beginning of level
 * G1.10 - Player can finish level
+* G1.11 - Working gun
 
-* G2.1 - Player can manually controls vertical gravity
-* G2.2 - Player can manually controls horizontal gravity
-* G2.3 - Player can manually locks screen scroll
+* G2.1 - Player can manually control vertical gravity
+* G2.2 - Player can manually control horizontal gravity
+* G2.3 - Player can manually lock screen scroll
 * G2.4 - Mechanic for next region
 * G2.5 - Player can progress through levels
 
