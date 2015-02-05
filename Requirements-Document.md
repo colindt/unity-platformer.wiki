@@ -1,7 +1,7 @@
 Goal:
-* G1 - Create platformer game
-* G2 - Initially available on Android
-* G3 - Put onto market
+* 1 - Create platformer game
+* 2 - Initially available on Android
+* 3 - Put onto market
 
 Naming standard: Lx.y, where L is the category, x is milestone #, y is item in group
 Gameplay:
