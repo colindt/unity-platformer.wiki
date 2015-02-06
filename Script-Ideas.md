@@ -14,7 +14,7 @@ C- Who are you?
 
 M- I am Mother. We need to test your functionality. Run test.exe -c Child017
 
-
+-------------------------------------------------------------------------
 
 Go to the Tutorial Level (Moving, shooting, gravity, keys)
 
@@ -40,16 +40,14 @@ C- Got it
 
 M- Unlock the door to finish the level!
 
-
-
+----------------------------------------------------------------------
 Go to next Tutorial Level (Horizontal and vertical scrolling)
 
 M- Go to the blocks over there → to see what happens
 
 C- cool stuff is happening
 
-
-
+----------------------------------------------------------------------------
 Go to Test Levels
 
 M- Now practice what I have taught you...
