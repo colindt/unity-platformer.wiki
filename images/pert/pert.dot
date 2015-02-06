@@ -6,7 +6,7 @@ digraph {
     nodesep=0.125;
     ranksep=0.125;
     graph [style=invis];
-    size="14.222"
+    size="18"
 
     // ###### Gameplay #####
     subgraph gameplay {
