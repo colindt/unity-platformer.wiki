@@ -1,4 +1,4 @@
-Based on [Requirements Document](Requirements-Document).
+Based on [Requirements Document](Requirements-Document).  
 Basis for [Pert & Gantt Charts](Pert-&-Gantt-Charts).
 
 # Gameplay
