@@ -467,14 +467,14 @@
 <ellipse fill="none" stroke="orange" stroke-width="2" cx="69" cy="-309" rx="53.066" ry="29.8983"/>
 <text text-anchor="start" x="47.5" y="-319.8" font-family="Arial" font-weight="bold" font-size="14.00">S1.1.1</text>
 <text text-anchor="start" x="31.5" y="-305.8" font-family="Arial" font-size="14.00">Story Goals</text>
-<text text-anchor="start" x="41.5" y="-291.8" font-family="Arial" font-style="italic" font-size="14.00">n weeks</text>
+<text text-anchor="start" x="41.5" y="-291.8" font-family="Arial" font-style="italic" font-size="14.00">1 weeks</text>
 </g>
 <!-- S1_1_2 -->
 <g id="node32" class="node"><title>S1_1_2</title>
 <ellipse fill="none" stroke="orange" stroke-width="2" cx="204" cy="-309" rx="48.5816" ry="29.8983"/>
 <text text-anchor="start" x="182.5" y="-319.8" font-family="Arial" font-weight="bold" font-size="14.00">S1.1.2</text>
 <text text-anchor="start" x="169.5" y="-305.8" font-family="Arial" font-size="14.00">Plot Points</text>
-<text text-anchor="start" x="176.5" y="-291.8" font-family="Arial" font-style="italic" font-size="14.00">n weeks</text>
+<text text-anchor="start" x="176.5" y="-291.8" font-family="Arial" font-style="italic" font-size="14.00">1 weeks</text>
 </g>
 <!-- S1_1_1&#45;&gt;S1_1_2 -->
 <g id="edge35" class="edge"><title>S1_1_1&#45;&gt;S1_1_2</title>
@@ -486,7 +486,7 @@
 <ellipse fill="none" stroke="orange" stroke-width="2" cx="365" cy="-309" rx="67.3507" ry="29.8983"/>
 <text text-anchor="start" x="343.5" y="-319.8" font-family="Arial" font-weight="bold" font-size="14.00">S1.2.1</text>
 <text text-anchor="start" x="317.5" y="-305.8" font-family="Arial" font-size="14.00">Old Lvls in Plot</text>
-<text text-anchor="start" x="337.5" y="-291.8" font-family="Arial" font-style="italic" font-size="14.00">n weeks</text>
+<text text-anchor="start" x="337.5" y="-291.8" font-family="Arial" font-style="italic" font-size="14.00">1 weeks</text>
 </g>
 <!-- S1_1_2&#45;&gt;S1_2_1 -->
 <g id="edge36" class="edge"><title>S1_1_2&#45;&gt;S1_2_1</title>
@@ -510,7 +510,7 @@
 <ellipse fill="none" stroke="orange" stroke-width="2" cx="550" cy="-309" rx="77.1494" ry="29.8983"/>
 <text text-anchor="start" x="528.5" y="-319.8" font-family="Arial" font-weight="bold" font-size="14.00">S1.3.1</text>
 <text text-anchor="start" x="495.5" y="-305.8" font-family="Arial" font-size="14.00">New Regs in Plot</text>
-<text text-anchor="start" x="522.5" y="-291.8" font-family="Arial" font-style="italic" font-size="14.00">n weeks</text>
+<text text-anchor="start" x="522.5" y="-291.8" font-family="Arial" font-style="italic" font-size="14.00">1 weeks</text>
 </g>
 <!-- S1_2_1&#45;&gt;S1_3_1 -->
 <g id="edge37" class="edge"><title>S1_2_1&#45;&gt;S1_3_1</title>
@@ -546,7 +546,7 @@
 <ellipse fill="none" stroke="orange" stroke-width="2" cx="921" cy="-309" rx="87.8629" ry="29.8983"/>
 <text text-anchor="start" x="899.5" y="-319.8" font-family="Arial" font-weight="bold" font-size="14.00">S1.4.1</text>
 <text text-anchor="start" x="859" y="-305.8" font-family="Arial" font-size="14.00">Intro/1st Reg Script</text>
-<text text-anchor="start" x="893.5" y="-291.8" font-family="Arial" font-style="italic" font-size="14.00">n weeks</text>
+<text text-anchor="start" x="893.5" y="-291.8" font-family="Arial" font-style="italic" font-size="14.00">2 weeks</text>
 </g>
 <!-- S1_3_1&#45;&gt;S1_4_1 -->
 <g id="edge38" class="edge"><title>S1_3_1&#45;&gt;S1_4_1</title>
@@ -606,7 +606,7 @@
 <ellipse fill="none" stroke="orange" stroke-width="2" cx="1262" cy="-368" rx="59.2941" ry="29.8983"/>
 <text text-anchor="start" x="1240.5" y="-378.8" font-family="Arial" font-weight="bold" font-size="14.00">S2.1.1</text>
 <text text-anchor="start" x="1220" y="-364.8" font-family="Arial" font-size="14.00"> Reg 2 Script</text>
-<text text-anchor="start" x="1234.5" y="-350.8" font-family="Arial" font-style="italic" font-size="14.00">n weeks</text>
+<text text-anchor="start" x="1234.5" y="-350.8" font-family="Arial" font-style="italic" font-size="14.00">2 weeks</text>
 </g>
 <!-- S1_4_1&#45;&gt;S2_1_1 -->
 <g id="edge39" class="edge"><title>S1_4_1&#45;&gt;S2_1_1</title>
