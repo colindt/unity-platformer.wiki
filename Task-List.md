@@ -25,13 +25,13 @@
 * G2.5.1 - Make finish level start player at next level
 
 # Level Design
-* L1.1.1 - Design instructions/test level
-* L1.1.2 - Incorporate all mechanics into test level
-* L1.1.3 - Construct test level in Unity
-* L1.1.4 - Test test level gameplay
-* L1.2.1 - Play with proposed mechanics
-* L1.2.2 - Design puzzles using proposed mechanics
-* L2.1.1 - Incorporate puzzles depending on new mechanics
+* L1.1.1 - Design instructions/test level - [1 wk]
+* L1.1.2 - Incorporate all mechanics into test level - [1 wk]
+* L1.1.3 - Construct test level in Unity - [1 wk]
+* L1.1.4 - Test test level gameplay - [1 wk]
+* L1.2.1 - Play with proposed mechanics - [2 wks]
+* L1.2.2 - Design puzzles using proposed mechanics - [3 wks]
+* L2.1.1 - Incorporate puzzles depending on new mechanics - [2 wks]
 
 # Story
 * S1.1.1 - Identify story line goals
@@ -48,13 +48,13 @@
 * E2.4.1 - Design new mechanics for regions 3, 4
 
 # Art
-* A1.1.1 - Initial idea for intro screen - 1 wk
-* A1.1.2 - Fully made intro screen - 3 wks
-* A1.2.1 - Review sprites for initial levels - 1 wk
-* A1.2.2 - Make any new required sprites - 2 wks
-* A1.3.1 - Make rough concept art for region 2 - 3 wks
-* A1.3.2 - Make rough concept art for region 3 - 4 wks
-* A1.4.1 - Concept for sprites for region 2 - 3 wks
-* A2.1.1 - Actual sprites for region 2 - 4 wks
-* A2.1.2 - Actual pixelated art for region 2 - 5 wks
-* A2.2.1 - Make rough concept art for region 4 - 5 wks
+* A1.1.1 - Initial idea for intro screen - [1 wk]
+* A1.1.2 - Fully made intro screen - [3 wks]
+* A1.2.1 - Review sprites for initial levels - [1 wk]
+* A1.2.2 - Make any new required sprites - [2 wks]
+* A1.3.1 - Make rough concept art for region 2 - [3 wks]
+* A1.3.2 - Make rough concept art for region 3 - [4 wks]
+* A1.4.1 - Concept for sprites for region 2 - [3 wks]
+* A2.1.1 - Actual sprites for region 2 - [4 wks]
+* A2.1.2 - Actual pixelated art for region 2 - [5 wks]
+* A2.2.1 - Make rough concept art for region 4 - [5 wks]
