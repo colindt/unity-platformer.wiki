@@ -1,3 +1,6 @@
+Based on [Requirements Document](Requirements-Document).
+Basis for [Pert & Gantt Charts](Pert-&-Gantt-Charts).
+
 # Gameplay
 * G1.1.1 - Make a player controllable
 * G1.2.1 - Control player with left/right and jump
