@@ -2,6 +2,8 @@ Based on [Requirements Document](Requirements-Document).
 Basis for [Pert & Gantt Charts](Pert-&-Gantt-Charts).
 
 # Gameplay
+[1 wk each estimate. -Colin]
+
 * G1.1.1 - Make a player controllable
 * G1.2.1 - Control player with left/right and jump
 * G1.3.1 - Make blocks that when touched change gravity
@@ -45,10 +47,10 @@ Basis for [Pert & Gantt Charts](Pert-&-Gantt-Charts).
 * S2.1.1 - Write script for region 2 - [2 wks]
 
 # Environment
-* E2.1.1 - Remake initial 10 levels
-* E2.2.1 - Decide on mechanic for region 2
-* E2.3.1 - Design regions 3, 4
-* E2.4.1 - Design new mechanics for regions 3, 4
+* E2.1.1 - Remake initial 10 levels - [1 wk]
+* E2.2.1 - Decide on mechanic for region 2 - [1 wk]
+* E2.3.1 - Design regions 3, 4 - [3 wks]
+* E2.4.1 - Design new mechanics for regions 3, 4 - [2 wks]
 
 # Art
 * A1.1.1 - Initial idea for intro screen - [1 wk]
