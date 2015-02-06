@@ -73,10 +73,10 @@ digraph {
         node [color=orange];
 
         subgraph cluster_story_m1 {
-            S1_1_1        [label=<<b>S1.1.1</b><br />Story Goals<br /><i>1 weeks</i>>];
-            S1_1_2        [label=<<b>S1.1.2</b><br />Plot Points<br /><i>1 weeks</i>>];
-            S1_2_1        [label=<<b>S1.2.1</b><br />Old Lvls in Plot<br /><i>1 weeks</i>>];
-            S1_3_1        [label=<<b>S1.3.1</b><br />New Regs in Plot<br /><i>1 weeks</i>>];
+            S1_1_1        [label=<<b>S1.1.1</b><br />Story Goals<br /><i>1 week</i>>];
+            S1_1_2        [label=<<b>S1.1.2</b><br />Plot Points<br /><i>1 week</i>>];
+            S1_2_1        [label=<<b>S1.2.1</b><br />Old Lvls in Plot<br /><i>2 weeks</i>>];
+            S1_3_1        [label=<<b>S1.3.1</b><br />New Regs in Plot<br /><i>2 weeks</i>>];
             S1_4_1        [label=<<b>S1.4.1</b><br />Intro/1st Reg Script<br /><i>2 weeks</i>>];
         }
         S2_1_1        [label=<<b>S2.1.1</b><br /> Reg 2 Script<br /><i>2 weeks</i>>];
