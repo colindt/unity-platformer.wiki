@@ -1,4 +1,6 @@
 # Pert Chart
-[![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/pert/pert.png)](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/pert/pert.svg)
+Click for a better view.
+
+[![](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/pert/pert.png)](https://raw.githubusercontent.com/wiki/colindt/unity-platformer/images/pert/pert.png)
 
 # Gantt Chart
