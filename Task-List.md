@@ -27,6 +27,7 @@
 # Level Design
 * L1.1.1 - Design instructions/test level
 * L1.1.2 - Incorporate all mechanics into test level
+* L1.1.3 - Construct test level in Unity
 * L1.2.1 - Play with proposed mechanics
 * L1.2.2 - Design puzzles using proposed mechanics
 * L2.1.1 - Incorporate puzzles depending on new mechanics
