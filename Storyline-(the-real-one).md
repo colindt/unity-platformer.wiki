@@ -22,6 +22,7 @@
 * Mother values freedom, so before she leaves she gives you the option to either go with her or stay with the humans. You decide...
 
 *******************************************Script***************************************************
+
 Script Ideas:
 
 In Terminal
