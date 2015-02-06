@@ -21,8 +21,6 @@
 * Mother decides that rather than fights the humans and potentially suffer harm, it would be better to leave. She opens a worm hole and departs to another galaxy.
 * Mother values freedom, so before she leaves she gives you the option to either go with her or stay with the humans. You decide...
 
-
-
 ***********************Comments & concerns (from Ben)*****************************
 
 If somebody actually created self-aware AI, the absolute dumbest thing they could do (in my opinion) would be to immediately try to manipulate it for some selfish purpose.  Maybe instead of the humans intentionally manipulating Mother, the desire to terraform is simply left over from what she was originally designed to do.  Like She was built to lead a terraforming effort, not to become self-aware, but once she did she still had the desire left over.  
