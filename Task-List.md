@@ -1,5 +1,4 @@
-Tasks:
-
+# Gameplay
 * G1.1.1 - Make a player controllable
 * G1.2.1 - Control player with left/right and jump
 * G1.3.1 - Make blocks that when touched change gravity
@@ -24,21 +23,29 @@ Tasks:
 * G2.3.1 - Make button layover to lock screen scroll
 * G2.4.1 - Make mechanic for next region work
 * G2.5.1 - Make finish level start player at next level
+
+# Level Design
 * L1.1.1 - Design instructions/test level
 * L1.1.2 - Incorporate all mechanics into test level
 * L1.2.1 - Play with proposed mechanics
 * L1.2.2 - Design puzzles using proposed mechanics
 * L2.1.1 - Incorporate puzzles depending on new mechanics
+
+# Story
 * S1.1.1 - Identify story line goals
 * S1.1.2 - Identify exposition and plot points
 * S1.2.1 - Incorporate existing levels into exposition/plot
 * S1.3.1 - Incorporate new regions into exposition/plot
 * S1.4.1 - Write script for intro and initial 10 levels
 * S2.1.1 - Write script for region 2
+
+# Environment
 * E2.1.1 - Remake initial 10 levels
 * E2.2.1 - Decide on mechanic for region 2
 * E2.3.1 - Design regions 3, 4
 * E2.4.1 - Design new mechanics for regions 3, 4
+
+# Art
 * A1.1.1 - Initial idea for intro screen
 * A1.1.2 - Fully made intro screen
 * A1.2.1 - Review sprites for initial levels
