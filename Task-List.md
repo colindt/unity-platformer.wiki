@@ -37,12 +37,12 @@ Basis for [Pert & Gantt Charts](Pert-&-Gantt-Charts).
 * L2.1.1 - Incorporate puzzles depending on new mechanics - [2 wks]
 
 # Story
-* S1.1.1 - Identify story line goals
-* S1.1.2 - Identify exposition and plot points
-* S1.2.1 - Incorporate existing levels into exposition/plot
-* S1.3.1 - Incorporate new regions into exposition/plot
-* S1.4.1 - Write script for intro and initial 10 levels
-* S2.1.1 - Write script for region 2
+* S1.1.1 - Identify story line goals - [1 wk]
+* S1.1.2 - Identify exposition and plot points - [1 wk]
+* S1.2.1 - Incorporate existing levels into exposition/plot - [1 wk]
+* S1.3.1 - Incorporate new regions into exposition/plot - [1 wk]
+* S1.4.1 - Write script for intro and initial 10 levels - [2 wks]
+* S2.1.1 - Write script for region 2 - [2 wks]
 
 # Environment
 * E2.1.1 - Remake initial 10 levels
