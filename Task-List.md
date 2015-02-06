@@ -7,10 +7,10 @@
 * G1.6.1 - Make spikes that hurt player
 * G1.6.2 - Implement health system
 * G1.6.3 - Make player die after health is gone
-* G1.9.1 - When player dies, make him restart level
 * G1.7.1;G1.8.1 - Make horizontal lock screen work
 * G1.7.2;G1.8.2 - Make vertical lock screen work
 * G1.7.3 - Make blocks that lock the screen
+* G1.9.1 - When player dies, make him restart level
 * G1.10.1 - Make finish level blocks
 * G1.10.2 - Make finish level blocks finish the level
 * G1.11.1 - Make button to fire gun
