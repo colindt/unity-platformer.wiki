@@ -46,13 +46,13 @@
 * E2.4.1 - Design new mechanics for regions 3, 4
 
 # Art
-* A1.1.1 - Initial idea for intro screen
-* A1.1.2 - Fully made intro screen
-* A1.2.1 - Review sprites for initial levels
-* A1.2.2 - Make any new required sprites
-* A1.3.1 - Make rough concept art for region 2
-* A1.3.2 - Make rough concept art for region 3
-* A1.4.1 - Concept for sprites for region 2
-* A2.1.1 - Actual sprites for region 2
-* A2.1.2 - Actual pixelated art for region 2
-* A2.2.1 - Make rough concept art for region 4
+* A1.1.1 - Initial idea for intro screen - 1 wk
+* A1.1.2 - Fully made intro screen - 3 wks
+* A1.2.1 - Review sprites for initial levels - 1 wk
+* A1.2.2 - Make any new required sprites - 2 wks
+* A1.3.1 - Make rough concept art for region 2 - 3 wks
+* A1.3.2 - Make rough concept art for region 3 - 4 wks
+* A1.4.1 - Concept for sprites for region 2 - 3 wks
+* A2.1.1 - Actual sprites for region 2 - 4 wks
+* A2.1.2 - Actual pixelated art for region 2 - 5 wks
+* A2.2.1 - Make rough concept art for region 4 - 5 wks
