@@ -1,3 +1,5 @@
+Basis for [Task List](Task-List).
+
 # Goal
 * 1 - Create platformer game
 * 2 - Adapt to android devices
