@@ -2,8 +2,6 @@ Based on [Requirements Document](Requirements-Document).
 Basis for [Pert & Gantt Charts](Pert-&-Gantt-Charts).
 
 # Gameplay
-[1 wk each estimate. -Colin]
-
 * G1.1.1 - Make a player controllable [1 wk]
 * G1.2.1 - Control player with left/right and jump [1 wk]
 * G1.3.1 - Make blocks that when touched change gravity [1 wk]
