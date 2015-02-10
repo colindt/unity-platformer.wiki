@@ -1,10 +1,10 @@
-Based on [Requirements Document](Requirements-Document).  
+Based on [Requirements Document](Requirements-Document).
 Basis for [Pert & Gantt Charts](Pert-&-Gantt-Charts).
 
 # Gameplay
-* G1.1.1 - Make a player controllable [1 wk]
-* G1.2.1 - Control player with left/right and jump [1 wk]
-* G1.3.1 - Make blocks that when touched change gravity [1 wk]
+* G1.1.1 - Make a player controllable [1 day]
+* G1.2.1 - Control player with left/right and jump [1 day]
+* G1.3.1 - Make blocks that when touched change gravity [3 days]
 * G1.4.1 - Make blocks that break when shot [2 days]
 * G1.5.1 - Make keys and unlockable doors [2 days]
 * G1.6.1 - Make spikes that hurt player [2 days]
@@ -28,13 +28,12 @@ Basis for [Pert & Gantt Charts](Pert-&-Gantt-Charts).
 * G2.5.1 - Make finish level start player at next level [1 day]
 
 # Level Design
-* L1.1.1 - Design instructions/test level - [1 wk]
-* L1.1.2 - Incorporate all mechanics into test level - [1 wk]
-* L1.1.3 - Construct test level in Unity - [1 wk]
-* L1.1.4 - Test test level gameplay - [1 wk]
-* L1.2.1 - Play with proposed mechanics - [2 wks]
-* L1.2.2 - Design puzzles using proposed mechanics - [3 wks]
-* L2.1.1 - Incorporate puzzles depending on new mechanics - [2 wks]
+* L1.1.1 - Design instructions/test level - [2 days]
+* L1.1.2 - Construct test level in Unity - [1 day]
+* L1.1.3 - Test test level gameplay - [1 day]
+* L1.2.1 - Play with proposed mechanics - [3 days]
+* L1.2.2 - Design puzzles using proposed mechanics - [8 days]
+* L2.1.1 - Incorporate puzzles depending on new mechanics - [5 days]
 
 # Story
 * S1.1.1 - Identify story line goals - [1 day]
@@ -45,10 +44,10 @@ Basis for [Pert & Gantt Charts](Pert-&-Gantt-Charts).
 * S2.1.1 - Write script for region 2 - [3 days]
 
 # Environment
-* E2.1.1 - Remake initial 10 levels - [1 wk]
-* E2.2.1 - Decide on mechanic for region 2 - [1 wk]
-* E2.3.1 - Design regions 3, 4 - [3 wks]
-* E2.4.1 - Design new mechanics for regions 3, 4 - [2 wks]
+* E2.1.1 - Remake initial 10 levels - [2 days]
+* E2.2.1 - Decide on mechanic for region 2 - [1 day]
+* E2.3.1 - Design regions 3, 4 - [4 days]
+* E2.4.1 - Design new mechanics for regions 3, 4 - [1 day]
 
 # Art
 * A1.1.1 - Initial idea for intro screen - [1 day]
