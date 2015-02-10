@@ -15,37 +15,37 @@ digraph {
         G1_1_1        [label=<<b>G1.1.1</b><br />Player<br /><i>n days</i>>];
         G1_2_1        [label=<<b>G1.2.1</b><br />L/R Jump<br /><i>n days</i>>];
         G1_3_1        [label=<<b>G1.3.1</b><br />Gravity Blx<br /><i>n days</i>>];
-        G1_5_1        [label=<<b>G1.5.1</b><br />Keys/Doors<br /><i>n days</i>>];
+        G1_5_1        [label=<<b>G1.5.1</b><br />Keys/Doors<br /><i>2 days</i>>];
         subgraph cluster_spikes {
-            G1_6_1        [label=<<b>G1.6.1</b><br />Spikes<br /><i>n days</i>>];
-            G1_6_2        [label=<<b>G1.6.2</b><br />Health<br /><i>n days</i>>];
-            G1_6_3        [label=<<b>G1.6.3</b><br />Death<br /><i>n days</i>>];
-            G1_9_1        [label=<<b>G1.9.1</b><br />Lvl Restart<br /><i>n days</i>>];
+            G1_6_1        [label=<<b>G1.6.1</b><br />Spikes<br /><i>2 days</i>>];
+            G1_6_2        [label=<<b>G1.6.2</b><br />Health<br /><i>2 days</i>>];
+            G1_6_3        [label=<<b>G1.6.3</b><br />Death<br /><i>2 days</i>>];
+            G1_9_1        [label=<<b>G1.9.1</b><br />Lvl Restart<br /><i>1 days</i>>];
         }
         subgraph cluster_lock {
-            G1_7_1_G1_8_1 [label=<<b>G1.7.1;G1.8.1</b><br />H Lock<br /><i>n days</i>>];
-            G1_7_2_G1_8_2 [label=<<b>G1.7.2;G1.8.2</b><br />V Lock<br /><i>n days</i>>];
-            G1_7_3        [label=<<b>G1.7.3</b><br />Lock Blx<br /><i>n days</i>>];
+            G1_7_1_G1_8_1 [label=<<b>G1.7.1;G1.8.1</b><br />H Lock<br /><i>3 days</i>>];
+            G1_7_2_G1_8_2 [label=<<b>G1.7.2;G1.8.2</b><br />V Lock<br /><i>1 days</i>>];
+            G1_7_3        [label=<<b>G1.7.3</b><br />Lock Blx<br /><i>1 days</i>>];
         }
         subgraph cluster_finish {
-            G1_10_1       [label=<<b>G1.10.1</b><br />End Blx<br /><i>n days</i>>];
-            G1_10_2       [label=<<b>G1.10.2</b><br />Finish Lvl<br /><i>n days</i>>];
+            G1_10_1       [label=<<b>G1.10.1</b><br />End Blx<br /><i>2 days</i>>];
+            G1_10_2       [label=<<b>G1.10.2</b><br />Finish Lvl<br /><i>1 days</i>>];
         }
         subgraph cluster_gun {
-            G1_11_1       [label=<<b>G1.11.1</b><br />Gun Bttn<br /><i>n days</i>>];
-            G1_11_2       [label=<<b>G1.11.2</b><br />Gun Fire<br /><i>n days</i>>];
-            G1_11_3       [label=<<b>G1.11.3</b><br />Bullet Interaction<br /><i>n days</i>>];
-            G1_4_1        [label=<<b>G1.4.1</b><br />Breaking Blx<br /><i>n days</i>>];
+            G1_11_1       [label=<<b>G1.11.1</b><br />Gun Bttn<br /><i>1 days</i>>];
+            G1_11_2       [label=<<b>G1.11.2</b><br />Gun Fire<br /><i>2 days</i>>];
+            G1_11_3       [label=<<b>G1.11.3</b><br />Bullet Interaction<br /><i>2 days</i>>];
+            G1_4_1        [label=<<b>G1.4.1</b><br />Breaking Blx<br /><i>2 days</i>>];
         }
         subgraph cluster_gravity_ctrl {
-            G2_0_1        [label=<<b>G2.0.1</b><br />Gravity Overlay<br /><i>n days</i>>];
-            G2_1_1        [label=<<b>G2.1.1</b><br />V Grav Ctrl<br /><i>n days</i>>];
-            G2_2_1        [label=<<b>G2.2.1</b><br />H Grav Ctrl<br /><i>n days</i>>];
+            G2_0_1        [label=<<b>G2.0.1</b><br />Gravity Overlay<br /><i>5 days</i>>];
+            G2_1_1        [label=<<b>G2.1.1</b><br />V Grav Ctrl<br /><i>1 days</i>>];
+            G2_2_1        [label=<<b>G2.2.1</b><br />H Grav Ctrl<br /><i>1 days</i>>];
         }
-        G2_3_1        [label=<<b>G2.3.1</b><br />Lock Overlay<br /><i>n days</i>>];
+        G2_3_1        [label=<<b>G2.3.1</b><br />Lock Overlay<br /><i>5 days</i>>];
         subgraph cluster_next {
-            G2_4_1        [label=<<b>G2.4.1</b><br />Next Reg<br /><i>n days</i>>];
-            G2_5_1        [label=<<b>G2.5.1</b><br />Next Lvl<br /><i>n days</i>>];
+            G2_4_1        [label=<<b>G2.4.1</b><br />Next Reg<br /><i>7 days</i>>];
+            G2_5_1        [label=<<b>G2.5.1</b><br />Next Lvl<br /><i>1 days</i>>];
         }
     }
 

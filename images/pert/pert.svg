@@ -61,7 +61,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="204" cy="-1123" rx="31.2258" ry="29.8983"/>
 <text text-anchor="start" x="182" y="-1133.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.6.2</text>
 <text text-anchor="start" x="184" y="-1119.8" font-family="Arial" font-size="14.00">Health</text>
-<text text-anchor="start" x="182" y="-1105.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="182" y="-1105.8" font-family="Arial" font-style="italic" font-size="14.00">2 days</text>
 </g>
 <!-- G1_1_1&#45;&gt;G1_6_2 -->
 <g id="edge21" class="edge"><title>G1_1_1&#45;&gt;G1_6_2</title>
@@ -73,7 +73,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="204" cy="-1039" rx="65.5227" ry="29.8983"/>
 <text text-anchor="start" x="157.5" y="-1049.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.7.1;G1.8.1</text>
 <text text-anchor="start" x="181.5" y="-1035.8" font-family="Arial" font-size="14.00">H Lock</text>
-<text text-anchor="start" x="182" y="-1021.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="182" y="-1021.8" font-family="Arial" font-style="italic" font-size="14.00">3 days</text>
 </g>
 <!-- G1_1_1&#45;&gt;G1_7_1_G1_8_1 -->
 <g id="edge22" class="edge"><title>G1_1_1&#45;&gt;G1_7_1_G1_8_1</title>
@@ -85,7 +85,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="204" cy="-971" rx="65.5227" ry="29.8983"/>
 <text text-anchor="start" x="157.5" y="-981.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.7.2;G1.8.2</text>
 <text text-anchor="start" x="181.5" y="-967.8" font-family="Arial" font-size="14.00">V Lock</text>
-<text text-anchor="start" x="182" y="-953.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="182" y="-953.8" font-family="Arial" font-style="italic" font-size="14.00">1 days</text>
 </g>
 <!-- G1_1_1&#45;&gt;G1_7_2_G1_8_2 -->
 <g id="edge23" class="edge"><title>G1_1_1&#45;&gt;G1_7_2_G1_8_2</title>
@@ -97,7 +97,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="204" cy="-887" rx="36.5405" ry="29.8983"/>
 <text text-anchor="start" x="178" y="-897.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.10.1</text>
 <text text-anchor="start" x="179.5" y="-883.8" font-family="Arial" font-size="14.00">End Blx</text>
-<text text-anchor="start" x="182" y="-869.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="182" y="-869.8" font-family="Arial" font-style="italic" font-size="14.00">2 days</text>
 </g>
 <!-- G1_1_1&#45;&gt;G1_10_1 -->
 <g id="edge19" class="edge"><title>G1_1_1&#45;&gt;G1_10_1</title>
@@ -109,7 +109,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="204" cy="-803" rx="38.7821" ry="29.8983"/>
 <text text-anchor="start" x="178" y="-813.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.11.2</text>
 <text text-anchor="start" x="176.5" y="-799.8" font-family="Arial" font-size="14.00">Gun Fire</text>
-<text text-anchor="start" x="182" y="-785.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="182" y="-785.8" font-family="Arial" font-style="italic" font-size="14.00">2 days</text>
 </g>
 <!-- G1_1_1&#45;&gt;G1_11_2 -->
 <g id="edge20" class="edge"><title>G1_1_1&#45;&gt;G1_11_2</title>
@@ -133,7 +133,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="735" cy="-643" rx="53.9813" ry="29.8983"/>
 <text text-anchor="start" x="713" y="-653.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.5.1</text>
 <text text-anchor="start" x="697" y="-639.8" font-family="Arial" font-size="14.00">Keys/Doors</text>
-<text text-anchor="start" x="713" y="-625.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="713" y="-625.8" font-family="Arial" font-style="italic" font-size="14.00">2 days</text>
 </g>
 <!-- G1_2_1&#45;&gt;G1_5_1 -->
 <g id="edge6" class="edge"><title>G1_2_1&#45;&gt;G1_5_1</title>
@@ -145,7 +145,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="1262" cy="-608" rx="67.7647" ry="29.8983"/>
 <text text-anchor="start" x="1240" y="-618.8" font-family="Arial" font-weight="bold" font-size="14.00">G2.0.1</text>
 <text text-anchor="start" x="1214" y="-604.8" font-family="Arial" font-size="14.00">Gravity Overlay</text>
-<text text-anchor="start" x="1240" y="-590.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="1240" y="-590.8" font-family="Arial" font-style="italic" font-size="14.00">5 days</text>
 </g>
 <!-- G1_3_1&#45;&gt;G2_0_1 -->
 <g id="edge3" class="edge"><title>G1_3_1&#45;&gt;G2_0_1</title>
@@ -174,14 +174,14 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="365" cy="-1123" rx="31.2258" ry="29.8983"/>
 <text text-anchor="start" x="343" y="-1133.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.6.1</text>
 <text text-anchor="start" x="343" y="-1119.8" font-family="Arial" font-size="14.00">Spikes</text>
-<text text-anchor="start" x="343" y="-1105.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="343" y="-1105.8" font-family="Arial" font-style="italic" font-size="14.00">2 days</text>
 </g>
 <!-- G1_6_3 -->
 <g id="node7" class="node"><title>G1_6_3</title>
 <ellipse fill="none" stroke="red" stroke-width="2" cx="550" cy="-1123" rx="31.2258" ry="29.8983"/>
 <text text-anchor="start" x="528" y="-1133.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.6.3</text>
 <text text-anchor="start" x="531" y="-1119.8" font-family="Arial" font-size="14.00">Death</text>
-<text text-anchor="start" x="528" y="-1105.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="528" y="-1105.8" font-family="Arial" font-style="italic" font-size="14.00">2 days</text>
 </g>
 <!-- G1_6_1&#45;&gt;G1_6_3 -->
 <g id="edge14" class="edge"><title>G1_6_1&#45;&gt;G1_6_3</title>
@@ -198,7 +198,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="735" cy="-1123" rx="48.1667" ry="29.8983"/>
 <text text-anchor="start" x="713" y="-1133.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.9.1</text>
 <text text-anchor="start" x="701" y="-1119.8" font-family="Arial" font-size="14.00">Lvl Restart</text>
-<text text-anchor="start" x="713" y="-1105.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="713" y="-1105.8" font-family="Arial" font-style="italic" font-size="14.00">1 days</text>
 </g>
 <!-- G1_6_3&#45;&gt;G1_9_1 -->
 <g id="edge15" class="edge"><title>G1_6_3&#45;&gt;G1_9_1</title>
@@ -215,7 +215,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="365" cy="-971" rx="38.7821" ry="29.8983"/>
 <text text-anchor="start" x="343" y="-981.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.7.3</text>
 <text text-anchor="start" x="337.5" y="-967.8" font-family="Arial" font-size="14.00">Lock Blx</text>
-<text text-anchor="start" x="343" y="-953.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="343" y="-953.8" font-family="Arial" font-style="italic" font-size="14.00">1 days</text>
 </g>
 <!-- G1_7_1_G1_8_1&#45;&gt;G1_7_3 -->
 <g id="edge16" class="edge"><title>G1_7_1_G1_8_1&#45;&gt;G1_7_3</title>
@@ -232,7 +232,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="1262" cy="-918" rx="58.8803" ry="29.8983"/>
 <text text-anchor="start" x="1240" y="-928.8" font-family="Arial" font-weight="bold" font-size="14.00">G2.3.1</text>
 <text text-anchor="start" x="1220.5" y="-914.8" font-family="Arial" font-size="14.00">Lock Overlay</text>
-<text text-anchor="start" x="1240" y="-900.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="1240" y="-900.8" font-family="Arial" font-style="italic" font-size="14.00">5 days</text>
 </g>
 <!-- G1_7_3&#45;&gt;G2_3_1 -->
 <g id="edge17" class="edge"><title>G1_7_3&#45;&gt;G2_3_1</title>
@@ -249,7 +249,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="735" cy="-887" rx="42.3529" ry="29.8983"/>
 <text text-anchor="start" x="709" y="-897.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.10.2</text>
 <text text-anchor="start" x="705" y="-883.8" font-family="Arial" font-size="14.00">Finish Lvl</text>
-<text text-anchor="start" x="713" y="-869.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="713" y="-869.8" font-family="Arial" font-style="italic" font-size="14.00">1 days</text>
 </g>
 <!-- G1_10_1&#45;&gt;G1_10_2 -->
 <g id="edge10" class="edge"><title>G1_10_1&#45;&gt;G1_10_2</title>
@@ -261,7 +261,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="1262" cy="-794" rx="36.125" ry="29.8983"/>
 <text text-anchor="start" x="1240" y="-804.8" font-family="Arial" font-weight="bold" font-size="14.00">G2.5.1</text>
 <text text-anchor="start" x="1236.5" y="-790.8" font-family="Arial" font-size="14.00">Next Lvl</text>
-<text text-anchor="start" x="1240" y="-776.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="1240" y="-776.8" font-family="Arial" font-style="italic" font-size="14.00">1 days</text>
 </g>
 <!-- G1_10_2&#45;&gt;G2_5_1 -->
 <g id="edge11" class="edge"><title>G1_10_2&#45;&gt;G2_5_1</title>
@@ -278,14 +278,14 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="365" cy="-803" rx="38.7821" ry="29.8983"/>
 <text text-anchor="start" x="339" y="-813.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.11.1</text>
 <text text-anchor="start" x="337.5" y="-799.8" font-family="Arial" font-size="14.00">Gun Bttn</text>
-<text text-anchor="start" x="343" y="-785.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="343" y="-785.8" font-family="Arial" font-style="italic" font-size="14.00">1 days</text>
 </g>
 <!-- G1_11_3 -->
 <g id="node16" class="node"><title>G1_11_3</title>
 <ellipse fill="none" stroke="red" stroke-width="2" cx="550" cy="-803" rx="74.9067" ry="29.8983"/>
 <text text-anchor="start" x="524" y="-813.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.11.3</text>
 <text text-anchor="start" x="497" y="-799.8" font-family="Arial" font-size="14.00">Bullet Interaction</text>
-<text text-anchor="start" x="528" y="-785.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="528" y="-785.8" font-family="Arial" font-style="italic" font-size="14.00">2 days</text>
 </g>
 <!-- G1_11_1&#45;&gt;G1_11_3 -->
 <g id="edge8" class="edge"><title>G1_11_1&#45;&gt;G1_11_3</title>
@@ -302,7 +302,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="735" cy="-803" rx="55.7232" ry="29.8983"/>
 <text text-anchor="start" x="713" y="-813.8" font-family="Arial" font-weight="bold" font-size="14.00">G1.4.1</text>
 <text text-anchor="start" x="695.5" y="-799.8" font-family="Arial" font-size="14.00">Breaking Blx</text>
-<text text-anchor="start" x="713" y="-785.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="713" y="-785.8" font-family="Arial" font-style="italic" font-size="14.00">2 days</text>
 </g>
 <!-- G1_11_3&#45;&gt;G1_4_1 -->
 <g id="edge9" class="edge"><title>G1_11_3&#45;&gt;G1_4_1</title>
@@ -319,7 +319,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="1576" cy="-608" rx="49.4949" ry="29.8983"/>
 <text text-anchor="start" x="1554" y="-618.8" font-family="Arial" font-weight="bold" font-size="14.00">G2.1.1</text>
 <text text-anchor="start" x="1541" y="-604.8" font-family="Arial" font-size="14.00">V Grav Ctrl</text>
-<text text-anchor="start" x="1554" y="-590.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="1554" y="-590.8" font-family="Arial" font-style="italic" font-size="14.00">1 days</text>
 </g>
 <!-- G2_0_1&#45;&gt;G2_1_1 -->
 <g id="edge4" class="edge"><title>G2_0_1&#45;&gt;G2_1_1</title>
@@ -331,7 +331,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="1576" cy="-676" rx="49.4949" ry="29.8983"/>
 <text text-anchor="start" x="1554" y="-686.8" font-family="Arial" font-weight="bold" font-size="14.00">G2.2.1</text>
 <text text-anchor="start" x="1541" y="-672.8" font-family="Arial" font-size="14.00">H Grav Ctrl</text>
-<text text-anchor="start" x="1554" y="-658.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="1554" y="-658.8" font-family="Arial" font-style="italic" font-size="14.00">1 days</text>
 </g>
 <!-- G2_0_1&#45;&gt;G2_2_1 -->
 <g id="edge5" class="edge"><title>G2_0_1&#45;&gt;G2_2_1</title>
@@ -363,7 +363,7 @@
 <ellipse fill="none" stroke="red" stroke-width="2" cx="1743" cy="-794" rx="42.3529" ry="29.8983"/>
 <text text-anchor="start" x="1721" y="-804.8" font-family="Arial" font-weight="bold" font-size="14.00">G2.4.1</text>
 <text text-anchor="start" x="1713" y="-790.8" font-family="Arial" font-size="14.00">Next Reg</text>
-<text text-anchor="start" x="1721" y="-776.8" font-family="Arial" font-style="italic" font-size="14.00">n days</text>
+<text text-anchor="start" x="1721" y="-776.8" font-family="Arial" font-style="italic" font-size="14.00">7 days</text>
 </g>
 <!-- G2_4_1&#45;&gt;M2 -->
 <g id="edge67" class="edge"><title>G2_4_1&#45;&gt;M2</title>
