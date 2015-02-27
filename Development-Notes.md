@@ -4,3 +4,4 @@
 * [Test and Introduction Level](Test-and-Introduction-Level)
 * [Task List](Task-List)
 * [Script Ideas](Script-Ideas)
+* [Graphics Comparison](Graphics-Comparison)
