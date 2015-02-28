@@ -1,6 +1,6 @@
 I was looking at real canopies like this one, and I like the way the light comes through it, but it's too open. We need something more dense.
 
-[[images/concept/real_canopy.jpg | width = 300px ]]
+[[images/concept/real_canopy.JPG | width = 300px ]]
 
 So I found this concept image someone did in some 3D modeling program. It goes a little too far. Light almost can't penetrate it, and there are no tree trunks, but the canopy needs to be more like this to be able to walk on it, I think.
 
