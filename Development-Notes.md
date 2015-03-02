@@ -5,3 +5,4 @@
 * [Task List](Task-List)
 * [Script Ideas](Script-Ideas)
 * [Graphics Comparison](Graphics-Comparison)
+* [Pictures for Jungle Ideas](Pictures-for-Jungle-Ideas)
