@@ -1,7 +1,8 @@
 Types of testing:
 
-Unit tests: Black box variant probably useful for testing requirements
-We will design a test level that will allow us to test each of the game play requirements in order. If we can beat the level, then each of these requirements is met (except death). If automation possible on Android device, create a script that will play through the test level.
+--Unit tests
+Black box variant probably useful for testing requirements  
+We will design a test level that will allow us to test each of the game play requirements in order. If we can beat the level, then each of these requirements is met (except death). If automation possible on Android device, create a script that will play through the test level.  
 
 * G1.1 - User controlled player - Inherent in G1.2
 * G1.2 - Player can move left/right and jump - Simple puzzle that requires jump to the right, jump to the left
@@ -15,15 +16,17 @@ We will design a test level that will allow us to test each of the game play req
 * G1.10 - Player can finish level - Finish criteria
 * G1.11 - Working gun - Wall of breakable blocks
 
-Also negative testing:
-Gun doesn't break all blocks, just the breakable ones - shoot unbreakables and try to go through, and if the script still finishes the level, it worked.
+Also negative testing:  
+Gun doesn't break all blocks, just the breakable ones - shoot unbreakables and try to go through, and if the script still finishes the level, it worked.  
 
-Link to possible unit test level
+Link to possible unit test level  
 
-Functionality tests:
+--Functionality tests
 
-Compatibility tests: Does it work on all Android devices? Use emulator like Genymotion to allow testing of different types and versions of devices. Try single automated script on all, with allowed modification in case of strange differences.
+--Compatibility tests
+Does it work on all Android devices? Use emulator like Genymotion to allow testing of different types and versions of devices. Try single automated script on all, with allowed modification in case of strange differences.
 
-Soak tests: Leave game running for hours on the start screen, in a level not moving, in a level holding a key, in a level jumping, in a level continually dying
+--Soak tests
+Leave game running for hours on the start screen, in a level not moving, in a level holding a key, in a level jumping, in a level continually dying  
 
 Automated tests: Can we use testing frameworks to play the game?
