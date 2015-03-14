@@ -1,6 +1,6 @@
 Types of testing:
 
-Unit tests: Probably useful for testing requirements
+Unit tests: Black box variant probably useful for testing requirements
 We will design a test level that will allow us to test each of the game play requirements in order. If we can beat the level, then each of these requirements is met (except death). If automation possible on Android device, create a script that will play through the test level.
 
 * G1.1 - User controlled player - Inherent in G1.2
