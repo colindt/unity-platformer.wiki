@@ -1,8 +1,10 @@
 Types of testing:
 
 ##Unit tests
-Black box variant probably useful for testing requirements  
-We will design a test level that will allow us to test each of the game play requirements in order. If we can beat the level, then each of these requirements is met (except death). If automation possible on Android device, create a script that will play through the test level.  
+
+##Functionality tests
+
+We have designed a test level that allows us to test each of the game play requirements. If we can beat the level, then each of these requirements is met (except death). If automation possible on Android device, create a script that will play through the test level.  
 
 * G1.1 - User controlled player - Inherent in G1.2
 * G1.2 - Player can move left/right and jump - Simple puzzle that requires jump to the right, jump to the left
@@ -18,10 +20,6 @@ We will design a test level that will allow us to test each of the game play req
 
 Also negative testing:  
 Gun doesn't break all blocks, just the breakable ones - shoot unbreakables and try to go through, and if the script still finishes the level, it worked.  
-
-Link to possible unit test level  
-
-##Functionality tests
 
 ##Compatibility tests
 Does it work on all Android devices? Use emulator like Genymotion to allow testing of different types and versions of devices. Try single automated script on all, with allowed modification in case of strange differences.
