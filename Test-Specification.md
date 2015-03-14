@@ -29,4 +29,5 @@ Does it work on all Android devices? Use emulator like Genymotion to allow testi
 ##Soak tests
 Leave game running for hours on the start screen, in a level not moving, in a level holding a key, in a level jumping, in a level continually dying  
 
-Automated tests: Can we use testing frameworks to play the game?
+##Automated tests
+Can we use testing frameworks to play the game?
