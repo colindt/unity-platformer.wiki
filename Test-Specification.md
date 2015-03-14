@@ -1,6 +1,6 @@
 Types of testing:
 
---Unit tests
+##Unit tests
 Black box variant probably useful for testing requirements  
 We will design a test level that will allow us to test each of the game play requirements in order. If we can beat the level, then each of these requirements is met (except death). If automation possible on Android device, create a script that will play through the test level.  
 
@@ -21,12 +21,12 @@ Gun doesn't break all blocks, just the breakable ones - shoot unbreakables and t
 
 Link to possible unit test level  
 
---Functionality tests
+##Functionality tests
 
---Compatibility tests
+##Compatibility tests
 Does it work on all Android devices? Use emulator like Genymotion to allow testing of different types and versions of devices. Try single automated script on all, with allowed modification in case of strange differences.
 
---Soak tests
+##Soak tests
 Leave game running for hours on the start screen, in a level not moving, in a level holding a key, in a level jumping, in a level continually dying  
 
 Automated tests: Can we use testing frameworks to play the game?
