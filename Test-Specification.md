@@ -1,6 +1,9 @@
 Types of testing:
 
 Unit tests: Probably useful for testing requirements
+We will design a test level that will allow us to test each of the game play requirements in order. If we can beat the level, then each of these requirements is met.
+
+Link to level
 
 Functionality tests:
 
