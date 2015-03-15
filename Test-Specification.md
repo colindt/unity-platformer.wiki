@@ -2,6 +2,8 @@ Types of testing:
 
 ##Unit tests
 
+We are unsure of a unit testing framework in Unity, but if there is one, we will use it to test our modules. If there isn't one, we plan to try to build one that we can use.
+
 ##Functionality tests
 
 We have designed a test level that allows us to test each of the game play requirements. If we can beat the level, then each of these requirements is met (except death). If automation possible on Android device, create a script that will play through the test level.  
