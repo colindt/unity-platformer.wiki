@@ -23,3 +23,7 @@ Some ideas for the floor, too.
 And what it could look like from above.
 
 [[images/concept/hole_jungle_floor.jpg | width = 300px ]]
+
+Here's a mock-up of the level.
+
+[[images/concept/jungle_mock.png | width = 800px ]]
