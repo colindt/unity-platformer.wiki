@@ -10,7 +10,7 @@ Naming standard: Lx.y, where L is the category, x is milestone #, y is item in g
 # Gameplay
 * G1.1 - User controlled player
 * G1.2 - Player can move left/right and jump
-* G1.3 - Blocks that change gravity
+* G1.3 - Blocks that change gravity in all four directions
 * G1.4 - Blocks that break when shot with gun
 * G1.5 - Obtainable keys that unlock specific blocks
 * G1.6 - Spikes that hurt/kill player
