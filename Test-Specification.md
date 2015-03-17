@@ -7,8 +7,8 @@ We are unsure of a unit testing framework in Unity, but if there is one, we will
 ##Automated tests
 We hope that it will be possible to run Android automated tests against the game, as this will significantly help our testing process. We would use it for 2 main types of problems:  
   
--Unit functionality tests: We can use automated testing to verify that a puzzle can be solved or that a feature works properly by building a test module to handle the puzzle.  
--Integration tests: We can use the test modules to play through levels, which allows us to do integration testing on all of the pieces.  
+* Unit functionality tests: We can use automated testing to verify that a puzzle can be solved or that a feature works properly by building a test module to handle the puzzle.  
+* Integration tests: We can use the test modules to play through levels, which allows us to do integration testing on all of the pieces.  
   
 We would have to make sure that the testing modules work across all devices, so there may be extra work in building solution modules for different versions and devices. We describe our compatibility testing below.  
   
@@ -51,12 +51,12 @@ Does it work on all Android devices? Use emulator like Genymotion to allow testi
 ##Soak tests
 Soak tests, or tests of running a program for an extended amount of time, are used to catch memory leaks. We plan to use them to test several different scenarios:  
   
-- Leave game running for hours on the start screen
-- Character in a level not moving
-- Character in a level holding a button
-- Character in a level continually jumping
-- Character in a level continually dying (Using automation)
-- Character in a level falling  
+* Leave game running for hours on the start screen
+* Character in a level not moving
+* Character in a level holding a button
+* Character in a level continually jumping
+* Character in a level continually dying (Using automation)
+* Character in a level falling  
   
 ##Beta test
 After implementing the aforementioned testing plans and completing the second milestone (or the levels ported over from the original game), we will do a beta test of the game by allowing a small group of about 100 people install and play the game. We will follow a MapReduce model of these tests to prevent duplicates, as described below:  
