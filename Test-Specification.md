@@ -12,9 +12,9 @@ Below we examine each of these types of testing and document how we will use the
 
 ##Unit testing
 
-We are unsure of a unit testing framework in Unity, but if there is one, we will use it to test our modules. If there isn't one, we plan to try to build one that we can use.  
+We will attempt to use Unity Test Tools to do unit testing on our product. In the case that these tools are not sufficient, we will develop extensions on them to test several scenarios.
   
-This unit test framework will be vital to testing some of the core mechanics of the game. These are the tests for which we will use it:  
+A unit test framework will be vital to testing some of the core mechanics of the game. These are the tests for which we will use it:  
 
 * Switching gravity also switches the angle at which the player is displayed
 * Player death event is triggered after taking the damage necessary to kill the player
