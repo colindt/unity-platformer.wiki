@@ -103,13 +103,13 @@ We will do compatibility testing to determine whether or not our product works o
 We will do this by developing and testing on Android 4.4 and 5.0 physical devices, but since there are so many devices that run Android, it will not be possible to test solely on physical devices. As such, we will use an emulator like Genymotion to allow testing of different types and versions of devices. Given that we will have automated scripts, we will run them against all of the different devices in our analysis.
 
 ##Soak testing
-Soak tests, or tests of running a program for an extended amount of time, are used to catch memory leaks. We plan to use them to test several different scenarios:  
+Soak tests, or tests of running a program for an extended amount of time, are used to catch memory leaks. We plan to use them with automation to test the following scenarios:  
   
 * Leave game running for hours on the start screen
 * Character in a level not moving
 * Character in a level holding a button
 * Character in a level continually jumping
-* Character in a level continually dying (Using automation)
+* Character in a level continually dying
 * Character in a level falling  
   
 ##Beta testing
