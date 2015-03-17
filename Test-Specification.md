@@ -69,7 +69,7 @@ As listed below, our requirements can be tied to specific features of our test l
   This will be tested with G1.6.
   
 * G1.10 - Player can finish level  
-  Finish criteria
+  This will be determined by whether or not the level can be completed.
   
 * G1.11 - Working gun  
   There will be blocks that must be broken for completion of the level.
@@ -81,21 +81,21 @@ See [Test and Introduction Level](Test-and-Introduction-Level) for a view of a p
 For milestone 2 game play requirements, we will create a second test level that tests the new requirements:  
 
 * G2.1 - Player can manually control vertical gravity  
-  Level will have no gravity blocks
+  The level will have no gravity blocks, but will still require switching of gravity to be completed.
   
 * G2.2 - Player can manually control horizontal gravity  
-  same as G2.1
+  This will pass with G2.1.
   
 * G2.3 - Player can manually lock screen scroll  
-  level will require this feature to advance
+  The level will require player wrapping around the screen without having locking blocks.
   
 * G2.4 - Mechanic for next region  
-  at present, this is undecided, so we cannot test it as yet
+  At present, this is undecided, so we will plan for how to test it when it is decided.
   
 * G2.5 - Player can progress through levels  
-  finishing the first test level will advance to the second
+  We will verify that finishing the first test level will advance the player to the second.
   
-A link to the design will be added here when it is available.
+A link to the design for this new test level will be added here when it is available.
 
 ##Compatibility testing
 We will do compatibility testing to determine whether or not our product works on all Android devices. We will guarantee our device works on all devices after Android 4.0 (Ice Cream Sandwich), and analyze how well it works on previous devices for possible expansion.  
