@@ -4,6 +4,16 @@ Types of testing:
 
 We are unsure of a unit testing framework in Unity, but if there is one, we will use it to test our modules. If there isn't one, we plan to try to build one that we can use.
 
+##Automated tests
+We hope that it will be possible to run Android automated tests against the game, as this will significantly help our testing process. We would use it for 2 main types of problems:  
+  
+-Unit functionality tests
+We can use automated testing to verify that a puzzle can be solved or that a feature works properly by building a test module to handle the puzzle.
+-Integration tests
+We can use the test modules to play through levels, which allows us to do integration testing on all of the pieces.  
+  
+We would have to make sure that the testing modules work across all devices, so there may be extra work in building solution modules for different versions and devices. We describe our compatibility testing below.
+
 ##Functionality tests
 
 We have designed a test level that allows us to test each of the game play requirements. If we can beat the level, then each of these requirements is met (except death). If automation possible on Android device, create a script that will play through the test level.  
@@ -27,7 +37,11 @@ Gun doesn't break all blocks, just the breakable ones - shoot unbreakables and t
 Does it work on all Android devices? Use emulator like Genymotion to allow testing of different types and versions of devices. Try single automated script on all, with allowed modification in case of strange differences.
 
 ##Soak tests
-Leave game running for hours on the start screen, in a level not moving, in a level holding a key, in a level jumping, in a level continually dying  
-
-##Automated tests
-Can we use testing frameworks to play the game?
+Soak tests, or tests of running a program for an extended amount of time, are used to catch memory leaks. We plan to use them to test several different scenarios:  
+  
+- Leave game running for hours on the start screen
+- Character in a level not moving
+- Character in a level holding a button
+- Character in a level continually jumping
+- Character in a level continually dying (Using automation)
+- Character in a level falling
