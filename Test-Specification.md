@@ -1,6 +1,14 @@
-Types of testing:
+In examining the testing that we could do on our game, we determined that there are 7 main types of testing that would be beneficial in determining the quality of our product. They are as follows:  
 
-##Unit tests
+* Unit testing
+* Automation testing
+* Functionality testing
+* Compatibility testing
+* Soak testing
+* Beta testing
+* Requirements testing
+
+##Unit testing
 
 We are unsure of a unit testing framework in Unity, but if there is one, we will use it to test our modules. If there isn't one, we plan to try to build one that we can use.  
   
@@ -12,7 +20,7 @@ This unit test framework will be vital to testing some of the core mechanics of 
 * Picking up health increases the player's health if less than max
 * Picking up health only increases player's health to max
 
-##Automated tests
+##Automated testing  
 We hope that it will be possible to run Android automated tests against the game, as this will significantly help our testing process. We would use it for 2 main types of problems:  
   
 * Unit functionality tests: We can use automated testing to verify that a puzzle can be solved or that a feature works properly by building a test module to handle the puzzle.  
@@ -22,7 +30,7 @@ We would have to make sure that the testing modules work across all devices, so 
   
 Our team has some familiarity with Android's UIAutomator tool, which allows for automated interactions with the Android device. If this tool proves to be inadequate, we will consider other options, like Selendroid or robotium.
 
-##Functionality tests
+##Functionality testing
 
 We have designed a test level that allows us to test each of the game play requirements. If we can beat the level, then each of these requirements is met (except death). If automation possible on Android device, create a script that will play through the test level.  
 
@@ -53,10 +61,10 @@ For milestone 2 game play requirements, we will create a second test level that 
 
 A link to the design will be added here when it is available.
 
-##Compatibility tests
+##Compatibility testing
 Does it work on all Android devices? Use emulator like Genymotion to allow testing of different types and versions of devices. Try single automated script on all, with allowed modification in case of strange differences.
 
-##Soak tests
+##Soak testing
 Soak tests, or tests of running a program for an extended amount of time, are used to catch memory leaks. We plan to use them to test several different scenarios:  
   
 * Leave game running for hours on the start screen
@@ -66,7 +74,7 @@ Soak tests, or tests of running a program for an extended amount of time, are us
 * Character in a level continually dying (Using automation)
 * Character in a level falling  
   
-##Beta test
+##Beta testing
 After implementing the aforementioned testing plans and completing the second milestone (or the levels ported over from the original game), we will do a beta test of the game by allowing a small group of about 100 people install and play the game. We will follow a MapReduce model of these tests to prevent duplicates, as described below:  
   
 - Mappers: report bugs to their assigned reducer.
