@@ -37,40 +37,42 @@ Our team has some familiarity with Android's UIAutomator tool, which allows for 
 
 ##Functionality testing
 
-We have designed a test level that allows us to test each of the game play requirements. If we can beat the level, then each of these requirements is met (except G1.6). If automation possible on Android device, create a script that will play through the test level.  
+We have designed a test level that allows us to test each of the game play requirements. If we can beat the level, we will know that each of these requirements is met (except G1.6). If we find automation to be suitable for Android devices, we will create a script that can play through the test level. This is feasible as our game should be completely deterministic.  
+
+As listed below, our requirements can be tied to specific features of our test level:  
 
 * G1.1 - User controlled player  
-  Inherent in G1.2
+  This requirement is inherent in the passing of G1.2.
   
 * G1.2 - Player can move left/right and jump  
-  Simple puzzle that requires jump to the right, jump to the left
+  There is a simple puzzle that requires jumps to the right and to the left
   
 * G1.3 - Blocks that change gravity in all four directions  
-  Path stops, gravity block up allows player to continue
+  There will be puzzles that require the changing of gravity at particular points.
   
 * G1.4 - Blocks that break when shot with gun  
-  Tested with G1.11  
+  This requirement passes with G1.11.  
   
 * G1.5 - Obtainable keys that unlock specific blocks  
-  Key right before locked block, which is part of a wall
+  There will be a puzzle that requires a key to finish the level.
   
 * G1.6 - Spikes that hurt/kill player  
-  Automated? See below
+  This will be tested by automation. After creating a script that can finish the level, we will create another script to cause the player to die. After death, we will run the original automation script and verify that the level is completed.
   
 * G1.7 - Blocks that lock screen  
-  Tested with G1.8
+  This requirement is tested with G1.8.
   
 * G1.8 - When screen is locked, player jumps from one side of lock to the other
-  Require locking and screen jumping in all 4 directions
+  We will have puzzles that requires that the player wrap around the level in all four directions.
   
 * G1.9 - When player dies, he starts at beginning of level  
-  With G1.6
+  This will be tested with G1.6.
   
 * G1.10 - Player can finish level  
   Finish criteria
   
 * G1.11 - Working gun  
-  Wall of breakable blocks
+  There will be blocks that must be broken for completion of the level.
   
 We will also do negative testing on some of these requirements. For example, we will test that the gun doesn't break all blocks, just the breakable ones. We will use automation testing to write a script that shoots unbreakable blocks and tries to go through. If the script still finishes the level, our requirements are met.  
   
