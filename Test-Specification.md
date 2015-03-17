@@ -35,6 +35,16 @@ Gun doesn't break all blocks, just the breakable ones - shoot unbreakables and t
   
 See [Test and Introduction Level](Test-and-Introduction-Level) for a view of a preliminary design for the test level.  
 
+For milestone 2 game play requirements, we will create a second test level that tests the new requirements:  
+
+* G2.1 - Player can manually control vertical gravity - level will have no gravity blocks
+* G2.2 - Player can manually control horizontal gravity - same as G2.1
+* G2.3 - Player can manually lock screen scroll - level will require this feature to advance
+* G2.4 - Mechanic for next region - at present, this is undecided, so we cannot test it as yet
+* G2.5 - Player can progress through levels - finishing the first test level will advance to the second
+
+A link to the design will be added here when it is available.
+
 ##Compatibility tests
 Does it work on all Android devices? Use emulator like Genymotion to allow testing of different types and versions of devices. Try single automated script on all, with allowed modification in case of strange differences.
 
