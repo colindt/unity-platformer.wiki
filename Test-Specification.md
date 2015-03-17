@@ -32,6 +32,8 @@ We have designed a test level that allows us to test each of the game play requi
 
 Also negative testing:  
 Gun doesn't break all blocks, just the breakable ones - shoot unbreakables and try to go through, and if the script still finishes the level, it worked.  
+  
+See [Test and Introduction Level](Test-and-Introduction-Level) for a view of a preliminary design for the test level.  
 
 ##Compatibility tests
 Does it work on all Android devices? Use emulator like Genymotion to allow testing of different types and versions of devices. Try single automated script on all, with allowed modification in case of strange differences.
