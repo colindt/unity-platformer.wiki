@@ -67,3 +67,32 @@ After implementing the aforementioned testing plans and completing the second mi
 We will assign 2 or 3 team members to the reducer role, as bug count requires.  
 
 ##Requirements testing
+Some requirements cannot be tested using the automated tool, as they are more of a verification type of testing. For these, we will have a suite of manual test cases. Listed below are the requirements not listed above, with a description of how we will test them.
+
+### Level Design
+* L1.1 - Create instructions/test level - Inherent in game play tests listed above
+* L1.2 - Design puzzles using newly discussed possible mechanics - Once mechanic is decided, we will verify that they work using automation, as described above
+* ----------
+* L2.1 - Design for next region using new mechanics, plugging in puzzles previously designed - We will verify that there are new levels that include the mechanics that we decide on
+
+### Storyline
+* S1.1 - Create a story line - We will verify that a story line exists
+* S1.2 - Use of existing levels makes sense - We will verify that the story line is in-world feasible
+* S1.3 - Scaleable - Makes addition of new regions make sense - We will verify that the story line allows for new levels and regions in a way that is in-world feasible
+* S1.4 - Write script for intro and initial 10 levels - We will verify that the script is written following the story line
+* ----------
+* S2.1 - Write script for next region - We will verify that the script is written following the story line
+
+### Environment
+* E2.1 - Port initial 10 levels from old version - We will attempt to use automation to run through each of the original levels and as such verify that they exist in the new version
+* E2.2 - Decide on mechanic for next region - We will verify that a mechanic was decided
+* E2.3 - Design new "regions" with several levels in each - We will verify that new regions' concept art exists
+* E2.4 - Design upgrades that suit environment - We will verify that the upgrades suit the environment, meaning that they are in-game feasible to the environment
+
+### Art
+* A1.1 - Art for intro screen - We will verify that the intro screen art exists
+* A1.2 - Changes to original sprites for initial 10 levels - Discarded requirement
+* A1.3 - Concept for each of the possible regions - Inherent in E2.3
+* A1.4 - New basic sprites for new regions - We will verify that sprites exists for the new regions
+* ----------
+* A2.1 - In-depth art for next region - We will verify that the next region has models and artwork with which the Unity team can develop
