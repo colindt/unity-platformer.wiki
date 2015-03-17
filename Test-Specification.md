@@ -96,7 +96,9 @@ For milestone 2 game play requirements, we will create a second test level that 
 A link to the design will be added here when it is available.
 
 ##Compatibility testing
-Does it work on all Android devices? Use emulator like Genymotion to allow testing of different types and versions of devices. Try single automated script on all, with allowed modification in case of strange differences.
+We will do compatibility testing to determine whether or not our product works on all Android devices. We will guarantee our device works on all devices after Android 4.0 (Ice Cream Sandwich), and analyze how well it works on previous devices for possible expansion.  
+
+We will do this by developing and testing on Android 4.4 and 5.0 physical devices, but since there are so many devices that run Android, it will not be possible to test solely on physical devices. As such, we will use an emulator like Genymotion to allow testing of different types and versions of devices. Given that we will have automated scripts, we will run them against all of the different devices in our analysis.
 
 ##Soak testing
 Soak tests, or tests of running a program for an extended amount of time, are used to catch memory leaks. We plan to use them to test several different scenarios:  
@@ -111,8 +113,8 @@ Soak tests, or tests of running a program for an extended amount of time, are us
 ##Beta testing
 After implementing the aforementioned testing plans and completing the second milestone (or the levels ported over from the original game), we will do a beta test of the game by allowing a small group of about 100 people install and play the game. We will follow a MapReduce model of these tests to prevent duplicates, as described below:  
   
-- Mappers: report bugs to their assigned reducer.
-- Reducers: compare bugs and combine them into a smaller set of bugs that are then reported and tracked on the issue board; reducers assign bugs to specific developers.  
+* Mappers report bugs to their assigned reducer.
+* Reducers compare bugs and combine them into a smaller set of bugs that are then reported and tracked on the issue board; reducers assign bugs to specific developers.  
   
 We will assign 2 or 3 team members to the reducer role, as bug count requires.  
 
