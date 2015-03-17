@@ -25,8 +25,10 @@ A unit test framework will be vital to testing some of the core mechanics of the
 ##Automated testing  
 We hope that it will be possible to run Android automated tests against the game, as this will significantly help our testing process. We would use it for 2 main types of problems:  
   
-* Unit functionality tests: We can use automated testing to verify that a puzzle can be solved or that a feature works properly by building a test module to handle the puzzle.  
-* Integration tests: We can use the test modules to play through levels, which allows us to do integration testing on all of the pieces.  
+* Unit functionality tests  
+    We can use automated testing to verify that a puzzle can be solved or that a feature works properly by building a test module to handle the puzzle.  
+* Integration tests  
+    We can use the test modules to play through levels, which allows us to do integration testing on all of the pieces.  
   
 We would have to make sure that the testing modules work across all devices, so there may be extra work in building solution modules for different versions and devices. We describe our compatibility testing below.  
   
