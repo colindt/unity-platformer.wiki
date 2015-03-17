@@ -10,7 +10,9 @@ We hope that it will be possible to run Android automated tests against the game
 -Unit functionality tests: We can use automated testing to verify that a puzzle can be solved or that a feature works properly by building a test module to handle the puzzle.  
 -Integration tests: We can use the test modules to play through levels, which allows us to do integration testing on all of the pieces.  
   
-We would have to make sure that the testing modules work across all devices, so there may be extra work in building solution modules for different versions and devices. We describe our compatibility testing below.
+We would have to make sure that the testing modules work across all devices, so there may be extra work in building solution modules for different versions and devices. We describe our compatibility testing below.  
+  
+Our team has some familiarity with Android's UIAutomator tool, which allows for automated interactions with the Android device. If this tool proves to be inadequate, we will consider other options, like Selendroid or robotium.
 
 ##Functionality tests
 
@@ -52,4 +54,6 @@ After implementing the aforementioned testing plans and completing the second mi
 - Mappers: report bugs to their assigned reducer.
 - Reducers: compare bugs and combine them into a smaller set of bugs that are then reported and tracked on the issue board; reducers assign bugs to specific developers.  
   
-We will assign 2 or 3 team members to the reducer role, as bug count requires.
+We will assign 2 or 3 team members to the reducer role, as bug count requires.  
+
+##Requirements testing
