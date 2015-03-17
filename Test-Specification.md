@@ -27,6 +27,7 @@ We hope that it will be possible to run Android automated tests against the game
   
 * Unit functionality tests  
   We can use automated testing to verify that a puzzle can be solved or that a feature works properly by building a test module to handle the puzzle.  
+  
 * Integration tests  
   We can use the test modules to play through levels, which allows us to do integration testing on all of the pieces.  
   
