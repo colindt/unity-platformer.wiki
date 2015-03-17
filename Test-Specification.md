@@ -121,12 +121,19 @@ After implementing the aforementioned testing plans and completing the second mi
 We will assign 2 or 3 team members to the reducer role, as bug count requires.  
 
 ##Requirements testing
-Some requirements cannot be tested using the automated tool, as they are more of a verification type of testing. For these, we will have a suite of manual test cases. Listed below are the requirements not listed above, with a description of how we will test them.
+
+The following requirements will be tested using the tools listed above:  
+
+* L1.1 - Create instructions/test level  
+  This will be inherent in game play tests listed above.
+  
+* L1.2 - Design puzzles using newly discussed possible mechanics  
+  Once we decide on which mechanics to implement, we will verify that they work using automation, as described above
+  
+Some requirements cannot be tested using the automated tools, as they are more of a verification type of testing. For these, we will have a suite of manual test cases. Listed below are the requirements that will require manual testing and verification.
 
 ### Level Design
-* L1.1 - Create instructions/test level - Inherent in game play tests listed above
-* L1.2 - Design puzzles using newly discussed possible mechanics - Once mechanic is decided, we will verify that they work using automation, as described above
-* ----------
+
 * L2.1 - Design for next region using new mechanics, plugging in puzzles previously designed - We will verify that there are new levels that include the mechanics that we decide on
 
 ### Storyline
