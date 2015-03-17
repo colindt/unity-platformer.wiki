@@ -7,6 +7,8 @@ In examining the testing that we could do on our game, we determined that there 
 * Soak testing
 * Beta testing
 * Requirements testing
+  
+Below we examine each of these types of testing and document how we will use them.  
 
 ##Unit testing
 
