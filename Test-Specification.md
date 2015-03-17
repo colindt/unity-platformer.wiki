@@ -72,19 +72,27 @@ We have designed a test level that allows us to test each of the game play requi
 * G1.11 - Working gun  
   Wall of breakable blocks
   
-Also negative testing:  
-Gun doesn't break all blocks, just the breakable ones - shoot unbreakables and try to go through, and if the script still finishes the level, it worked.  
+We will also do negative testing on some of these requirements. For example, we will test that the gun doesn't break all blocks, just the breakable ones. We will use automation testing to write a script that shoots unbreakable blocks and tries to go through. If the script still finishes the level, our requirements are met.  
   
 See [Test and Introduction Level](Test-and-Introduction-Level) for a view of a preliminary design for the test level.  
 
 For milestone 2 game play requirements, we will create a second test level that tests the new requirements:  
 
-* G2.1 - Player can manually control vertical gravity - level will have no gravity blocks
-* G2.2 - Player can manually control horizontal gravity - same as G2.1
-* G2.3 - Player can manually lock screen scroll - level will require this feature to advance
-* G2.4 - Mechanic for next region - at present, this is undecided, so we cannot test it as yet
-* G2.5 - Player can progress through levels - finishing the first test level will advance to the second
-
+* G2.1 - Player can manually control vertical gravity  
+  Level will have no gravity blocks
+  
+* G2.2 - Player can manually control horizontal gravity  
+  same as G2.1
+  
+* G2.3 - Player can manually lock screen scroll  
+  level will require this feature to advance
+  
+* G2.4 - Mechanic for next region  
+  at present, this is undecided, so we cannot test it as yet
+  
+* G2.5 - Player can progress through levels  
+  finishing the first test level will advance to the second
+  
 A link to the design will be added here when it is available.
 
 ##Compatibility testing
