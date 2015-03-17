@@ -5,6 +5,6 @@ Date | Deliverable
 31 Jan | [Requirements Document](Requirements-Document)
 7 Feb | [Pert & Gantt Charts](Pert-&-Gantt-Charts)
 14 Feb | [Design Document](Design-Document)
-14 Mar | Test Plan and Specification
+14 Mar | [Test Plan and Specification](Test-Specification)
 28 Mar | Code Review Performed
 14 Apr | Video Report of Project
