@@ -128,7 +128,10 @@ The following requirements will be tested using the tools listed above:
   This will be inherent in game play tests listed above.
   
 * L1.2 - Design puzzles using newly discussed possible mechanics  
-  Once we decide on which mechanics to implement, we will verify that they work using automation, as described above
+  Once we decide on which mechanics to implement, we will verify that they work using automation, as described above  
+  
+* E2.1 - Port initial 10 levels from old version  
+  We will attempt to use automation to play through each of the original levels and as such verify that they exist in the new version
   
 Some requirements cannot be tested using the automated tools, as they are more of a verification type of testing. For these, we will have a suite of manual test cases. Listed below are the requirements that will require manual testing and verification.
 
@@ -145,14 +148,13 @@ Some requirements cannot be tested using the automated tools, as they are more o
 * S2.1 - Write script for next region
 
 ### Environment
-* E2.1 - Port initial 10 levels from old version - We will attempt to use automation to run through each of the original levels and as such verify that they exist in the new version
 * E2.2 - Decide on mechanic for next region
 * E2.3 - Design new "regions" with several levels in each
 * E2.4 - Design upgrades that suit environment
 
 ### Art
 * A1.1 - Art for intro screen
-* A1.2 - Changes to original sprites for initial 10 levels - Discarded requirement
+* A1.2 - Changes to original sprites for initial 10 levels
 * A1.3 - Concept for each of the possible regions
 * A1.4 - New basic sprites for new regions
 * ----------
