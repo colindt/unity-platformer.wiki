@@ -116,7 +116,7 @@ Soak tests, or tests of running a program for an extended amount of time, are us
 After implementing the aforementioned testing plans and completing the second milestone (or the levels ported over from the original game), we will do a beta test of the game by allowing a small group of about 100 people install and play the game. We will follow a MapReduce model of these tests to prevent duplicates, as described below:  
   
 * Mappers report bugs to their assigned reducer.
-* Reducers compare bugs and combine them into a smaller set of bugs that are then reported and tracked on the issue board; reducers assign bugs to specific developers.  
+* Reducers compare bugs and combine them into a smaller set of bugs that are then reported and tracked on the GitHub issue board; reducers assign bugs to specific developers.  
   
 We will assign 2 or 3 team members to the reducer role, as bug count requires.  
 
