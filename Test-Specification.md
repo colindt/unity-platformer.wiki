@@ -105,7 +105,7 @@ We will do this by developing and testing on Android 4.4 and 5.0 physical device
 ##Soak testing
 Soak tests, or tests of running a program for an extended amount of time, are used to catch memory leaks. We plan to use them with automation to test the following scenarios:  
   
-* Leave game running for hours on the start screen
+* Game running for hours on the start screen
 * Character in a level not moving
 * Character in a level holding a button
 * Character in a level continually jumping
