@@ -23,7 +23,7 @@ A unit test framework will be vital to testing some of the core mechanics of the
 * Picking up health only increases player's health to max
 
 ##Automated testing  
-We hope that it will be possible to run Android automated tests against the game, as this will significantly help our testing process. We would use it for 2 main types of problems:  
+We hope that it will be possible to run Android automated tests against the game, as this will significantly help our testing process. We would use it for 2 main types of testing:  
   
 * Unit functionality tests  
   We can use automated testing to verify that a puzzle can be solved or that a feature works properly by building a test module to handle the puzzle.  
