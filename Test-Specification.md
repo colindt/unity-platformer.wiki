@@ -48,7 +48,7 @@ As listed below, our requirements can be tied to specific features of our test l
   There is a simple puzzle that requires jumps to the right and to the left
   
 * G1.3 - Blocks that change gravity in all four directions  
-  There will be puzzles that require the changing of gravity at particular points.
+  There are puzzles that require the changing of gravity at particular points.
   
 * G1.4 - Blocks that break when shot with gun  
   This requirement passes with G1.11.  
@@ -63,13 +63,13 @@ As listed below, our requirements can be tied to specific features of our test l
   This requirement is tested with G1.8.
   
 * G1.8 - When screen is locked, player jumps from one side of lock to the other
-  We will have puzzles that requires that the player wrap around the level in all four directions.
+  We have puzzles that requires that the player wrap around the level in all four directions.
   
 * G1.9 - When player dies, he starts at beginning of level  
-  This will be tested with G1.6.
+  This requirement will be tested with G1.6.
   
 * G1.10 - Player can finish level  
-  This will be determined by whether or not the level can be completed.
+  This is determined by whether or not the level can be completed.
   
 * G1.11 - Working gun  
   There will be blocks that must be broken for completion of the level.
