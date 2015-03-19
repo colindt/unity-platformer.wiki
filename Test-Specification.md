@@ -65,7 +65,12 @@ The interaction between these elements is handled by the scene. These interactio
 * Bullet will disappear when hitting tangible objects
 * Bullet will destroy breakable blocks
 * Player, when hit by spikes, will take damage
-* Player, when taking damage, will die if health is reduced to 0.  
+* Player, when taking damage, will die if health is reduced to 0
+* Player will advance levels after touching the end flag
+* Gravity will change when a gravity block is touched
+* Screen locking blocks will change screen locking when touched
+* Player key count will increment when a key is touched
+* Player key count will decrease when a locked door is touched and key count is greater than 0  
   
 Artwork will be tested manually in the alpha phase, as listed below in the Alpha testing section and the Requirements testing section.
 
