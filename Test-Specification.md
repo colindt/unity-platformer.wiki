@@ -7,18 +7,18 @@ As our product is a game built using the Unity framework, the main components of
 The tests we will use on each sub-component are listed below next to the component that will be tested:  
   
 * Block
-    ** Standard  
-       Automated, Alpha, Beta
-    ** Breakable
-       Automated, Alpha, Beta
-    ** Intangible
-       Automated, Alpha, Beta
-    ** Gravity
-       Alpha, Beta, Unit
-    ** Screen locking
-       Automated, Alpha, Beta
-    ** Lock
-       Automated, Alpha, Beta
+  * Standard  
+     Automated, Alpha, Beta
+  * Breakable
+     Automated, Alpha, Beta
+  * Intangible
+     Automated, Alpha, Beta
+  * Gravity
+     Alpha, Beta, Unit
+  * Screen locking
+     Automated, Alpha, Beta
+  * Lock
+     Automated, Alpha, Beta
 * Player
 * Gun
 * Bullet
