@@ -69,6 +69,8 @@ The interaction between these elements is handled by the scene. These interactio
   
 Artwork will be tested manually in the alpha phase, as listed below in the Alpha testing section and the Requirements testing section.
 
+Since our game will be running on Android devices, user devices are another component that must be tested. This will be handled by compatibility testing.
+
 #Testing description
 
 In examining the testing that we could do on our game, we determined that there are 8 main types of testing that would be beneficial in determining the quality of our product. They are as follows:  
