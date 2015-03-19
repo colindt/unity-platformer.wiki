@@ -20,7 +20,9 @@ The tests we will use on each sub-component are listed below next to the compone
     * Alpha
     * Beta
   * Gravity
-     Alpha, Beta, Unit
+    * Alpha
+    * Beta
+    * Unit
   * Screen locking
     * Automated
     * Alpha
