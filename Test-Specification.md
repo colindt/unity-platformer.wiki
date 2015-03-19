@@ -1,10 +1,13 @@
-In examining the testing that we could do on our game, we determined that there are 7 main types of testing that would be beneficial in determining the quality of our product. They are as follows:  
+#Testing description
+
+In examining the testing that we could do on our game, we determined that there are 8 main types of testing that would be beneficial in determining the quality of our product. They are as follows:  
 
 * Unit testing
 * Automation testing
 * Functionality testing
 * Compatibility testing
 * Soak testing
+* Alpha testing
 * Beta testing
 * Requirements testing
   
@@ -112,8 +115,13 @@ Soak tests, or tests of running a program for an extended amount of time, are us
 * Character in a level continually dying
 * Character in a level falling  
   
+##Alpha testing
+After implementing the aforementioned testing plans and completing the second milestone (or the levels ported over from the original game), we will do an alpha test and have our team play through the game to make sure it is ready for beta testing, where we will release the game to a small test group.
+
+Our alpha test will involve a play-through of all levels to verify all of the previously mentioned game play requirements manually, as well as the manually tested requirements listed later on in this document.
+
 ##Beta testing
-After implementing the aforementioned testing plans and completing the second milestone (or the levels ported over from the original game), we will do a beta test of the game by allowing a small group of about 100 people install and play the game. We will follow a MapReduce model of these tests to prevent duplicates, as described below:  
+Upon completion of alpha testing, we will do a beta test of the game by allowing a small group of about 100 people install and play the game. We will follow a MapReduce model of these tests to prevent duplicates, as described below:  
   
 * Mappers report bugs to their assigned reducer.
 * Reducers compare bugs and combine them into a smaller set of bugs that are then reported and tracked on the GitHub issue board; reducers assign bugs to specific developers.  
