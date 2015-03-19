@@ -1,3 +1,44 @@
+In this document, we break down the different parts of the system and the ways that we will test them. The first section is the list of product components with the types of testing that will handle their verification. The second section is the list of testing types, how they will be used, and in which way the testing type will verify the component.
+
+#Product components
+
+As our product is a game built using the Unity framework, the main components of our system are artwork and sprites, objects, and scenes. Functional tests will be performed on the objects and scenes, and non-functional tests will be done on the sprites.
+
+The tests we will use on each sub-component are listed below next to the component that will be tested:  
+  
+* Block
+    ** Standard  
+       Automated, Alpha, Beta
+    ** Breakable
+       Automated, Alpha, Beta
+    ** Intangible
+       Automated, Alpha, Beta
+    ** Gravity
+       Alpha, Beta, Unit
+    ** Screen locking
+       Automated, Alpha, Beta
+    ** Lock
+       Automated, Alpha, Beta
+* Player
+* Gun
+* Bullet
+* Spike
+* Key
+* End flag  
+  
+The interaction between these elements is handled by the scene. These interactions are listed below.  
+  
+* Player walks on blocks
+* Player jumps off blocks
+* Player is affected by gravity
+* Player can shoot gun, creating a bullet
+* Bullet will disappear when hitting tangible objects
+* Bullet will destroy breakable blocks
+* Player, when hit by spikes, will take damage
+* Player, when taking damage, will die if health is reduced to 0.  
+  
+Artwork will be tested manually in the alpha phase, as listed below in the Alpha testing section and the Requirements testing section.
+
 #Testing description
 
 In examining the testing that we could do on our game, we determined that there are 8 main types of testing that would be beneficial in determining the quality of our product. They are as follows:  
