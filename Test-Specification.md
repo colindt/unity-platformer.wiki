@@ -32,11 +32,29 @@ The tests we will use on each sub-component are listed below next to the compone
     * Alpha
     * Beta
 * Player
+  * Automated
+  * Alpha
+  * Beta
 * Gun
+  * Automated
+  * Alpha
+  * Beta
 * Bullet
+  * Automated
+  * Alpha
+  * Beta
 * Spike
+  * Automated
+  * Alpha
+  * Beta
 * Key
-* End flag  
+  * Automated
+  * Alpha
+  * Beta
+* End flag
+  * Automated
+  * Alpha
+  * Beta
   
 The interaction between these elements is handled by the scene. These interactions are listed below.  
   
