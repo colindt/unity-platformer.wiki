@@ -160,7 +160,7 @@ As listed below, our requirements can be tied to specific features of our test l
 * G1.7 - Blocks that lock screen  
   This requirement is tested with G1.8.
   
-* G1.8 - When screen is locked, player jumps from one side of lock to the other
+* G1.8 - When screen is locked, player jumps from one side of lock to the other  
   We have puzzles that requires that the player wrap around the level in all four directions.
   
 * G1.9 - When player dies, he starts at beginning of level  
@@ -216,7 +216,7 @@ After implementing the aforementioned testing plans and completing the second mi
 Our alpha test will involve a play-through of all levels to verify all of the previously mentioned game play requirements manually, as well as the manually tested requirements listed later on in this document.
 
 ##Beta testing
-Upon completion of alpha testing, we will do a beta test of the game by allowing a small group of about 100 people install and play the game. We will follow a MapReduce model of these tests to prevent duplicates, as described below:  
+Upon completion of alpha testing, we will do a beta test of the game by allowing a small group of about 100 people to install and play the game. We will follow a MapReduce model of these tests to prevent duplicates, as described below:  
   
 * Mappers report bugs to their assigned reducer.
 * Reducers compare bugs and combine them into a smaller set of bugs that are then reported and tracked on the GitHub issue board; reducers assign bugs to specific developers.  
