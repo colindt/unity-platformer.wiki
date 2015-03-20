@@ -59,18 +59,60 @@ The tests we will use on each sub-component are listed below next to the compone
 The interaction between these elements is handled by the scene. These interactions are listed below.  
   
 * Player walks on blocks
+  * Alpha
+  * Beta
+  * Automated
 * Player jumps off blocks
+  * Alpha
+  * Beta
+  * Automated
 * Player is affected by gravity
+  * Alpha
+  * Beta
+  * Automated
 * Player can shoot gun, creating a bullet
+  * Alpha
+  * Beta
+  * Automated
 * Bullet will disappear when hitting tangible objects
+  * Alpha
+  * Beta
 * Bullet will destroy breakable blocks
+  * Alpha
+  * Beta
+  * Automated
 * Player, when hit by spikes, will take damage
+  * Alpha
+  * Beta
+  * Automated
+  * Unit
 * Player, when taking damage, will die if health is reduced to 0
+  * Alpha
+  * Beta
+  * Automated
+  * Unit
 * Player will advance levels after touching the end flag
+  * Alpha
+  * Beta
+  * Automated
 * Gravity will change when a gravity block is touched
+  * Alpha
+  * Beta
+  * Automated
 * Screen locking blocks will change screen locking when touched
+  * Alpha
+  * Beta
+  * Automated
 * Player key count will increment when a key is touched
-* Player key count will decrease when a locked door is touched and key count is greater than 0  
+  * Alpha
+  * Beta
+  * Automated
+  * Unit
+* Player key count will decrease when a locked door is touched and key count is greater than 0
+  * Alpha
+  * Beta
+  * Automated
+  * Unit  
   
 Artwork will be tested manually in the alpha phase, as listed below in the Alpha testing section and the Requirements testing section.
 
