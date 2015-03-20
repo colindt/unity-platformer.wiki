@@ -9,108 +9,83 @@ The tests we will use on each sub-component are listed below next to the compone
 * Block
   * Standard
     * Automated
-    * Alpha
-    * Beta
+    * Functionality
   * Breakable
     * Automated
-    * Alpha
-    * Beta
+    * Functionality
   * Intangible
     * Automated
-    * Alpha
-    * Beta
+    * Functionality
   * Gravity
-    * Alpha
-    * Beta
+    * Functionality
     * Unit
   * Screen locking
     * Automated
-    * Alpha
-    * Beta
+    * Functionality
   * Lock
     * Automated
-    * Alpha
-    * Beta
+    * Functionality
 * Player
   * Automated
-  * Alpha
-  * Beta
+  * Functionality
 * Gun
   * Automated
-  * Alpha
-  * Beta
+  * Functionality
 * Bullet
   * Automated
-  * Alpha
-  * Beta
+  * Functionality
 * Spike
   * Automated
-  * Alpha
-  * Beta
+  * Functionality
 * Key
   * Automated
-  * Alpha
-  * Beta
+  * Functionality
 * End flag
   * Automated
-  * Alpha
-  * Beta
+  * Functionality
   
 The interaction between these elements is handled by the scene. These interactions are listed below.  
   
 * Player walks on blocks
-  * Alpha
-  * Beta
+  * Functionality
   * Automated
 * Player jumps off blocks
-  * Alpha
-  * Beta
+  * Functionality
   * Automated
 * Player is affected by gravity
-  * Alpha
-  * Beta
+  * Functionality
   * Automated
 * Player can shoot gun, creating a bullet
-  * Alpha
-  * Beta
+  * Functionality
   * Automated
 * Bullet will disappear when hitting tangible objects
   * Alpha
-  * Beta
 * Bullet will destroy breakable blocks
-  * Alpha
-  * Beta
+  * Functionality
   * Automated
 * Player, when hit by spikes, will take damage
-  * Alpha
-  * Beta
+  * Functionality
   * Automated
   * Unit
 * Player, when taking damage, will die if health is reduced to 0
-  * Alpha
-  * Beta
+  * Functionality
   * Automated
   * Unit
 * Player will advance levels after touching the end flag
-  * Alpha
-  * Beta
+  * Functionality
   * Automated
 * Gravity will change when a gravity block is touched
-  * Alpha
-  * Beta
+  * Functionality
   * Automated
 * Screen locking blocks will change screen locking when touched
-  * Alpha
-  * Beta
+  * Functionality
   * Automated
 * Player key count will increment when a key is touched
-  * Alpha
-  * Beta
+  * Functionality
   * Automated
   * Unit
 * Player key count will decrease when a locked door is touched and key count is greater than 0
-  * Alpha
-  * Beta
+  * Functionality
   * Automated
   * Unit  
   
