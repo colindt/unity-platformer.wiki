@@ -1,5 +1,7 @@
 In this document, we break down the different parts of the system and the ways that we will test them. The first section is the list of product components with the types of testing that will handle their verification. The second section is the list of testing types, how they will be used, and in which way the testing type will verify the component.
 
+The purpose of this document is to show how we as a team will know that the product is ready to be put into production (or released in the Google Play Store). Our product is built up of basic building blocks, which make systems, which interact to make levels, which are chained together to make the game. The game is then released to customers, who run the game on their physical devices. In testing the basic blocks, the systems, and the levels, we verify that our product works well. in testing how the game works on many different devices, we are showing that the product will work well on customer systems. Therefore, this document helps us to know the quality of the product against a consumer device and verify that we are releasing a high quality product.
+
 #Product components
 
 As our product is a game built using the Unity framework, the main components of our system are artwork and sprites, objects, and scenes. Functional tests will be performed on the objects and scenes, and non-functional tests will be done on the sprites.
@@ -213,7 +215,14 @@ Soak tests, or tests of running a program for an extended amount of time, are us
 ##Alpha testing
 After implementing the aforementioned testing plans and completing the second milestone (or the levels ported over from the original game), we will do an alpha test and have our team play through the game to make sure it is ready for beta testing, where we will release the game to a small test group.
 
-Our alpha test will involve a play-through of all levels to verify all of the previously mentioned game play requirements manually, as well as the manually tested requirements listed later on in this document.
+Since we have some requirements that are not inherent in the ability to play the game, we will test some of them manually. Our alpha test will involve a play-through of all levels to verify all of the previously mentioned game play requirements manually, as well as the manually tested requirements listed below.
+
+* A1.1 - Art for intro screen  
+  We will verify that there is an introduction screen with developed artwork.
+* A1.2 - Changes to original sprites for initial 10 levels  
+  We will verify that the changes that our art team designed are implemented in the game.
+* S1.4 - Write script for intro and initial 10 levels  
+  We will verify that the script has been included in the game.
 
 ##Beta testing
 Upon completion of alpha testing, we will do a beta test of the game by allowing a small group of about 100 people to install and play the game. We will follow a MapReduce model of these tests to prevent duplicates, as described below:  
@@ -246,7 +255,6 @@ Some requirements cannot be tested using the automated tools, as they are more o
 * S1.1 - Create a story line
 * S1.2 - Use of existing levels makes sense
 * S1.3 - Scaleable - Makes addition of new regions make sense
-* S1.4 - Write script for intro and initial 10 levels
 * ----------
 * S2.1 - Write script for next region
 
@@ -256,8 +264,6 @@ Some requirements cannot be tested using the automated tools, as they are more o
 * E2.4 - Design upgrades that suit environment
 
 ### Art
-* A1.1 - Art for intro screen
-* A1.2 - Changes to original sprites for initial 10 levels
 * A1.3 - Concept for each of the possible regions
 * A1.4 - New basic sprites for new regions
 * ----------
