@@ -245,26 +245,32 @@ The following requirements will be tested using the tools listed above:
 * E2.1 - Port initial 10 levels from old version  
   We will attempt to use automation to play through each of the original levels and as such verify that they exist in the new version
   
-Some requirements cannot be tested using the automated tools, as they are more of a verification type of testing. For these, we will have a suite of manual test cases. Listed below are the requirements that will require manual testing and verification.
+The following requirements will not be testable from the game itself until additional development has been completed (i.e. levels and regions not included in the initial release). We list first the requirements that are completed and then the requirements that have not been completed. For each of these requirements, there will be links to other pages in this wiki for verification.
 
-### Level Design
+###Completed
+* S1.1 - Create a story line  
+  The story line is [here].
+* S1.2 - Use of existing levels makes sense  
+  Can be viewed in the link in S1.1.
+* S1.3 - Scaleable - Makes addition of new regions make sense  
+  Can be viewed in the link in S1.1.
 
-* L2.1 - Design for next region using new mechanics, plugging in puzzles previously designed
+###Partially completed
+* A1.3 - Concept for each of the possible regions  
+  This concept art can be viewed [here]. As more is added, we will add links here.
 
-### Storyline
-* S1.1 - Create a story line
-* S1.2 - Use of existing levels makes sense
-* S1.3 - Scaleable - Makes addition of new regions make sense
-* ----------
-* S2.1 - Write script for next region
-
-### Environment
-* E2.2 - Decide on mechanic for next region
-* E2.3 - Design new "regions" with several levels in each
-* E2.4 - Design upgrades that suit environment
-
-### Art
-* A1.3 - Concept for each of the possible regions
-* A1.4 - New basic sprites for new regions
-* ----------
+###Not completed
+* A1.4 - New basic sprites for new regions  
+  Some new sprite concepts are [here]. As more are completed, we will add links here.
+* L2.1 - Design for next region using new mechanics, plugging in puzzles previously designed  
+  The link for designs will be listed here when completed.
+* S2.1 - Write script for next region  
+  The link for this script will be listed here when completed.
+* E2.2 - Decide on mechanic for next region  
+  When environment is decided, upgrades and mechanics will be decided.  
+* E2.3 - Design new "regions" with several levels in each  
+  When designed, these regions will be linked here.
+* E2.4 - Design upgrades that suit environment  
+  When environment is decided, upgrades and mechanics will be decided.
 * A2.1 - In-depth art for next region
+  The page for art will be linked here.
