@@ -249,7 +249,7 @@ The following requirements will not be testable from the game itself until addit
 
 ###Completed
 * S1.1 - Create a story line  
-  The story line is [here].
+  The story line is [here](Storyline-(the-real-one)).
 * S1.2 - Use of existing levels makes sense  
   Can be viewed in the link in S1.1.
 * S1.3 - Scaleable - Makes addition of new regions make sense  
@@ -257,11 +257,11 @@ The following requirements will not be testable from the game itself until addit
 
 ###Partially completed
 * A1.3 - Concept for each of the possible regions  
-  This concept art can be viewed [here]. As more is added, we will add links here.
+  This concept art can be viewed [here](Pictures-for-Jungle-Ideas). As more is added, we will add links here.
 
 ###Not completed
 * A1.4 - New basic sprites for new regions  
-  Some new sprite concepts are [here]. As more are completed, we will add links here.
+  Some new sprite concepts are [here](Child-Concepts). As more are completed, we will add links here.
 * L2.1 - Design for next region using new mechanics, plugging in puzzles previously designed  
   The link for designs will be listed here when completed.
 * S2.1 - Write script for next region  
