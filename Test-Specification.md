@@ -272,5 +272,5 @@ The following requirements will not be testable from the game itself until addit
   When designed, these regions will be linked here.
 * E2.4 - Design upgrades that suit environment  
   When environment is decided, upgrades and mechanics will be decided.
-* A2.1 - In-depth art for next region
+* A2.1 - In-depth art for next region  
   The page for art will be linked here.
