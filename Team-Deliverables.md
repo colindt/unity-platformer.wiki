@@ -6,5 +6,5 @@ Date | Deliverable
 7 Feb | [Pert & Gantt Charts](Pert-&-Gantt-Charts)
 14 Feb | [Design Document](Design-Document)
 14 Mar | [Test Plan and Specification](Test-Specification)
-28 Mar | Code Review Performed
+28 Mar | [Code Review Performed](Code-Review)
 14 Apr | Video Report of Project

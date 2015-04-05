@@ -1,0 +1,1 @@
+We spent 50 minutes in the code review, and 10 minutes in postmortem.
