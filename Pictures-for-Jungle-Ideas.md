@@ -26,4 +26,4 @@ And what it could look like from above.
 
 Here's a mock-up of the level.
 
-[[images/concept/jungle_mock.png | width = 1200px ]]
+[[images/concept/jungle_mock.png | width = 1600px ]]
